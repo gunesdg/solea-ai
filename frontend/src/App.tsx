@@ -137,7 +137,7 @@ export default function App() {
           </div>
           <div className="mt-8 pt-4 border-t border-white/[0.07] px-2 text-[11px] leading-relaxed text-slate-500">
             <p className="text-slate-400">Veriler SQL Server'dan canlı okunur.</p>
-            <p className="mt-0.5">Ece Güneş Dağ · Veritabanı Yönetim Sistemleri</p>
+            <p className="mt-0.5">Ecegüneş Dağ · Veritabanı Yönetim Sistemleri</p>
           </div>
         </aside>
 

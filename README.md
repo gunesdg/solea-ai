@@ -4,7 +4,19 @@ Veritabanı Yönetim Sistemleri dersi dönem projesi.
 Hayali bir yapay zekâ uygulaması olan **Solea AI**'ın abonelerini, paketlerini, ödemelerini,
 model kullanımını ve destek taleplerini yöneten SQL Server veritabanı ve web tabanlı yönetim paneli.
 
-**Hazırlayan:** Ece Güneş Dağ
+| | |
+|---|---|
+| **Hazırlayan** | Ecegüneş Dağ (241046017), bireysel proje |
+| **Üniversite / bölüm** | İstanbul Gedik Üniversitesi, Yazılım Mühendisliği |
+| **Ders** | Veritabanı Yönetim Sistemleri |
+| **Öğretim elemanı** | Dr. Öğr. Üyesi Burcu Bektaş Güneş |
+| **Proje raporu** | [Project_Report.pdf](Project_Report.pdf) |
+| **ER diyagramı** | [ER_Diagram.pdf](ER_Diagram.pdf) |
+| **Veritabanı yedeği** | [Database.zip](Database.zip) (içinde SQL Server yedeği `Database.bak`) |
+| **Canlı uygulama** | Yok; uygulama aşağıdaki adımlarla yerelde çalıştırılır |
+
+**Öne çıkanlar:** 18 tablo (3NF), yaklaşık 284 bin kayıt, 30 belgelenmiş analiz sorgusu (17'si ileri düzey),
+16 INSERT/UPDATE/DELETE komutu, 3 view, 22 iş kuralı, 56/56 başarılı test senaryosu.
 
 > İsim: "Sol" (güneş) + "e" (Ece) + "a" (AI).
 
@@ -18,6 +30,21 @@ model kullanımını ve destek taleplerini yöneten SQL Server veritabanı ve we
 | Görselleştirme | SVG ve CSS ile yazılmış grafikler (güneş/yörünge görseli, çubuk grafikler, ısı haritası) |
 | Veri üretimi ve aktarımı | Python, Faker, CSV |
 
+## Ekran görüntüleri
+
+| Genel bakış (dashboard) | SQL sorgu paneli |
+|---|---|
+| ![Genel bakış](docs/ekran_goruntuleri/01_genel_bakis.png) | ![SQL sorgu paneli](docs/ekran_goruntuleri/09_sql_sorgu_paneli.png) |
+| **Kullanıcı detayı** | **Paketler** |
+| ![Kullanıcı detayı](docs/ekran_goruntuleri/04_kullanici_detay.png) | ![Paketler](docs/ekran_goruntuleri/07_paketler.png) |
+
+Dashboard grafikleri:
+
+![Gelir grafikleri](docs/ekran_goruntuleri/02a_gelir_grafikleri.png)
+![Analiz grafikleri](docs/ekran_goruntuleri/02b_analiz_grafikleri.png)
+
+Diğer ekranların görüntüleri `docs/ekran_goruntuleri/` klasöründe ve proje raporunun 8. bölümündedir.
+
 ## Klasör yapısı
 
 ```
@@ -30,6 +57,9 @@ frontend/        Arayüzün kaynak kodu (React + TypeScript); tasarim_SoleaDashb
 Data/raw/        Üretilen ham CSV dosyaları; Data/temizleme_raporu.md
 TumKodlar.sql    Tüm SQL kodları (otomatik üretilir, SSMS'te doğrudan çalışır)
 ER_Diagram.pdf   Veritabanı ilişki diyagramı
+Project_Report.pdf  Proje raporu
+Database.zip     SQL Server veritabanı yedeği (Database.bak, GitHub dosya boyutu sınırı nedeniyle sıkıştırılmış)
+docs/            Ekran görüntüleri
 ```
 
 ## Kurulum (Windows)
@@ -107,13 +137,16 @@ python Scripts\er_diagram.py        # ER diyagramını şemadan yeniden çizer (
 
 ## Veritabanı yedeği
 
-SSMS'te `SoleaAI` veritabanına sağ tıklayın → **Tasks → Back Up…** → hedef olarak
-`Database.bak` dosyasını seçin. Geri yüklemek için **Databases → Restore Database…**.
+Depodaki `Database.zip` içindeki `Database.bak` dosyası, veriler yüklenmiş `SoleaAI` veritabanının
+yedeğidir. Kurulum adımlarını çalıştırmak yerine bu yedek de kullanılabilir: ZIP'i açın, SSMS'te
+**Databases → Restore Database… → Device** ile `Database.bak` dosyasını seçin. Yeni yedek almak için veritabanına sağ tıklayıp **Tasks → Back Up…** kullanın.
 
 ## Veri kaynağı
 
 Gerçek abonelik verisi şirketlere özel olduğundan veriler, şartnamenin 5. maddesinin izin verdiği
-şekilde `Scripts/generate_data.py` ile **kurallı ve gerçekçi biçimde üretilmiştir** (kişisel veri
-içermez; isimler Faker kütüphanesiyle, e-postalar `example.com` alan adlarıyla oluşturulur).
+şekilde `Scripts/generate_data.py` ile **kurallı ve gerçekçi biçimde üretilmiştir**. Kişisel veri içermez:
+Türkçe isimler yaygın ad ve soyad listelerinden, diğer ülkelerin isimleri [Faker](https://faker.readthedocs.io/)
+kütüphanesiyle seçilir; e-postalar `example.com` gibi rezerve alan adlarını kullanır, kurum adları hayalidir.
+Ülke kodları [ISO 3166](https://www.iso.org/iso-3166-country-codes.html) standardındandır.
 Temizleme adımını göstermek için ham veriye bilerek hatalı kayıtlar eklenir ve `load_data.py`
 bunları ayıklar (bkz. `Data/temizleme_raporu.md`).
