@@ -1,6 +1,0 @@
-paket_id,ad,aylik_ucret,yillik_ucret,aylik_token_kotasi,gunluk_mesaj_limiti,seviye,satista_mi,aciklama
-1,Ücretsiz,0,0,75000,30,1,True,Solea Lite modeliyle temel sohbet. Günlük mesaj ve aylık token sınırı vardır.
-2,Başlangıç,199,1990,400000,100,2,False,İlk dönem paketi. 01.07.2025 itibarıyla yeni satışa kapatıldı.
-3,Plus,399,3990,1500000,250,3,True,"Bireysel kullanıcılar için: görsel üretme, kod yorumlayıcı ve dosya yükleme."
-4,Pro,999,9990,6000000,,4,True,"Yoğun kullanıcılar için tüm modeller, uzun bağlam ve öncelikli erişim."
-5,Ekip,749,7490,4000000,,5,True,"Kurumlar için kullanıcı başı fiyatlandırma, ortak çalışma alanı ve yönetim paneli."
