@@ -1,0 +1,46 @@
+organizasyon_id,ad,vergi_no,sektor,sehir_id,kayit_tarihi
+1,Marmara Yönetim Danışmanlığı A.Ş.,3342331444,Danışmanlık,1,2025-10-15
+2,Pınar Sağlık Grubu A.Ş.,6041077282,Sağlık,1,2026-04-04
+3,Defne Dijital Ltd. Şti.,3461913325,Yazılım,1,2026-06-26
+4,Beta Makine Ltd. Şti.,6384691345,Üretim,1,2026-01-13
+5,Defne Tıp Merkezi A.Ş.,5851297032,Sağlık,1,2025-12-23
+6,Işık Teknoloji Ltd. Şti.,4048664376,Yazılım,1,2026-10-09
+7,Tepe Yatırım Ltd. Şti.,9688350435,Finans,1,2026-02-19
+8,Kuzey Lojistik Ltd. Şti.,9484794724,Lojistik,1,2025-06-13
+9,Orion Finans A.Ş.,5797535404,Finans,1,2026-01-05
+10,Yıldız Finans Ltd. Şti.,9051354530,Finans,25,2025-11-16
+11,Atlas Kolej A.Ş.,8413195083,Eğitim,3,2026-03-13
+12,Ada E-Ticaret Ltd. Şti.,1408682679,E-ticaret,1,2025-03-12
+13,Nehir E-Ticaret A.Ş.,6441610557,E-ticaret,1,2025-08-18
+14,Zirve Portföy A.Ş.,9351728471,Finans,5,2026-07-19
+15,Atlas Kolej Ltd. Şti.,6802098081,Eğitim,5,2025-06-28
+16,Orion Market A.Ş.,3042564208,E-ticaret,1,2026-08-12
+17,Marmara Yönetim Danışmanlığı Ltd. Şti.,5612625534,Danışmanlık,4,2026-03-28
+18,Yıldız Makine Ltd. Şti.,1837688251,Üretim,17,2025-08-23
+19,Kule Klinik Ltd. Şti.,2065983005,Sağlık,6,2025-11-21
+20,Tepe Strateji Ltd. Şti.,9693195150,Danışmanlık,1,2025-07-16
+21,Ege Yazılım A.Ş.,8796247443,Yazılım,10,2025-10-19
+22,Işık Finans Ltd. Şti.,9707498495,Finans,16,2026-10-12
+23,Tepe Portföy Ltd. Şti.,8531866142,Finans,1,2025-03-07
+24,Atlas Makine A.Ş.,8355391086,Üretim,17,2026-08-20
+25,Yıldız Tekstil A.Ş.,6094902275,Üretim,35,2025-05-20
+26,Anka Teknoloji A.Ş.,4819463948,Yazılım,1,2025-10-08
+27,Ada Tıp Merkezi Ltd. Şti.,2494859983,Sağlık,1,2026-03-25
+28,Defne E-Ticaret A.Ş.,6390940254,E-ticaret,2,2025-04-02
+29,Orion Danışmanlık Ltd. Şti.,9166113970,Danışmanlık,5,2026-11-13
+30,Vega Yazılım A.Ş.,6794269335,Yazılım,6,2026-11-01
+31,Rota Teknoloji A.Ş.,6622844827,Yazılım,5,2026-09-11
+32,Defne Yazılım Ltd. Şti.,2007763259,Yazılım,1,2025-12-19
+33,Alfa Portföy A.Ş.,9285059776,Finans,2,2026-10-02
+34,Zirve Eğitim Kurumları Ltd. Şti.,1280130558,Eğitim,3,2026-08-25
+35,Meridyen Yönetim Danışmanlığı A.Ş.,4061539034,Danışmanlık,17,2026-03-29
+36,Marmara Klinik A.Ş.,3486244548,Sağlık,1,2025-12-14
+37,Pera Yazılım Ltd. Şti.,9237235959,Yazılım,11,2026-10-11
+38,Pınar Bilişim Ltd. Şti.,2943491459,Yazılım,1,2025-09-20
+39,Delta Medya A.Ş.,8629688984,Medya,7,2026-04-07
+40,Vega Tıp Merkezi Ltd. Şti.,8524540306,Sağlık,1,2026-10-12
+41,Kervan Eğitim Kurumları A.Ş.,1722637449,Eğitim,14,2025-05-15
+42,Rota Strateji Ltd. Şti.,1413204698,Danışmanlık,19,2025-12-02
+43,Ada Makine Ltd. Şti.,4074015025,Üretim,3,2026-10-25
+44,Bulut Yönetim Danışmanlığı A.Ş.,6891488253,Danışmanlık,1,2025-07-15
+45,Poyraz Makine Ltd. Şti.,9119164825,Üretim,1,2025-11-15

@@ -1,0 +1,39 @@
+sehir_id,ulke_id,ad
+1,1,İstanbul
+2,1,Ankara
+3,1,İzmir
+4,1,Bursa
+5,1,Antalya
+6,1,Kocaeli
+7,1,Konya
+8,1,Adana
+9,1,Gaziantep
+10,1,Eskişehir
+11,1,Kayseri
+12,1,Mersin
+13,1,Samsun
+14,1,Trabzon
+15,1,Diyarbakır
+16,1,Sakarya
+17,1,Denizli
+18,1,Tekirdağ
+19,1,Malatya
+20,1,Erzurum
+21,2,Berlin
+22,2,Köln
+23,2,Münih
+24,2,Frankfurt
+25,2,Hamburg
+26,3,Amsterdam
+27,3,Rotterdam
+28,4,Paris
+29,4,Lyon
+30,5,Londra
+31,5,Manchester
+32,6,New York
+33,6,San Francisco
+34,6,Austin
+35,7,Bakü
+36,7,Gence
+37,8,Dubai
+38,8,Abu Dabi

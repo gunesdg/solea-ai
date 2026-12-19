@@ -1,0 +1,1071 @@
+talep_id,kullanici_id,kategori,konu,oncelik,durum,olusturma_tarihi,kapanis_tarihi
+1,21,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-07-25 14:10:00,2026-07-26 09:25:32
+2,23,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-02-03 14:41:00,2026-02-03 20:30:04
+3,28,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-05-24 19:15:00,2026-05-29 18:34:55
+4,32,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-04-14 18:30:00,2026-04-19 06:00:51
+5,51,odeme,İade talebi,yuksek,cozuldu,2026-06-14 14:48:00,2026-06-15 05:30:57
+6,52,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-11-26 13:22:00,2026-11-27 06:41:24
+7,66,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-05-23 16:23:00,2026-05-24 08:23:06
+8,67,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-01-16 10:53:00,2026-01-18 11:48:35
+9,69,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-03-21 19:44:00,2026-03-22 20:52:08
+10,71,odeme,Kartım reddedildi,yuksek,cozuldu,2026-07-22 16:29:00,2026-07-22 22:03:54
+11,75,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-01-28 12:31:00,2026-01-28 18:59:07
+12,84,odeme,İade talebi,yuksek,cozuldu,2026-06-30 17:49:00,2026-06-30 23:07:57
+13,92,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-11-16 10:29:00,2026-11-16 12:34:58
+14,93,odeme,İade talebi,yuksek,cozuldu,2025-04-01 16:46:00,2025-04-02 01:13:25
+15,93,odeme,İade talebi,yuksek,cozuldu,2026-03-01 10:45:00,2026-03-01 19:44:28
+16,95,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2025-06-17 18:02:00,2025-06-18 15:37:49
+17,97,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-06-01 14:37:00,2026-06-05 08:00:19
+18,98,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2025-04-16 15:00:00,2025-04-16 17:05:51
+19,110,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2025-04-01 21:46:00,2025-04-02 02:49:22
+20,112,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-04-02 16:41:00,2026-04-05 22:27:45
+21,113,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2025-08-14 21:25:00,2025-08-15 06:21:54
+22,116,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-07-11 19:51:00,2026-07-12 06:00:07
+23,117,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2025-10-25 10:08:00,2025-10-25 20:06:27
+24,118,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2025-03-24 08:11:00,2025-03-25 01:05:46
+25,130,odeme,İade talebi,yuksek,cozuldu,2026-08-07 10:25:00,2026-08-07 19:46:43
+26,140,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-01-07 12:21:00,2026-01-08 00:37:42
+27,141,odeme,Kartım reddedildi,yuksek,cozuldu,2026-04-28 13:36:00,2026-04-28 22:46:17
+28,145,odeme,İade talebi,yuksek,cozuldu,2026-02-04 12:44:00,2026-02-04 17:32:01
+29,146,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-04-15 19:53:00,2026-04-16 21:17:46
+30,146,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-10-30 14:38:00,2026-10-31 02:37:05
+31,148,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2025-09-08 18:24:00,2025-09-09 00:06:44
+32,150,odeme,Kartım reddedildi,yuksek,cozuldu,2025-12-07 08:04:00,2025-12-07 17:26:28
+33,152,diger,Yeni özellik önerisi,yuksek,cozuldu,2026-07-15 12:10:00,2026-07-16 00:18:47
+34,154,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-07-24 16:23:00,2026-07-25 05:04:19
+35,155,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-10-06 21:16:00,2026-10-07 10:32:11
+36,164,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2025-08-06 13:03:00,2025-08-07 03:41:32
+37,167,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-09-28 12:30:00,2026-09-30 05:46:53
+38,168,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-11-23 13:42:00,2026-11-24 02:19:39
+39,169,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-10-06 22:57:00,2026-10-08 18:39:56
+40,200,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-05-03 12:36:00,2026-05-03 17:22:34
+41,225,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-04-07 18:30:00,2026-04-08 08:28:58
+42,227,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-04-08 12:53:00,2026-04-10 10:44:49
+43,236,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-01-28 15:00:00,2026-01-29 06:37:38
+44,244,odeme,Kartım reddedildi,yuksek,cozuldu,2025-11-22 17:35:00,2025-11-23 01:56:21
+45,256,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-02-04 11:10:00,2026-02-05 07:28:50
+46,256,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-02-16 19:44:00,2026-02-17 05:04:18
+47,281,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-06-20 17:00:00,2026-06-20 21:42:44
+48,338,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-09-26 20:39:00,2026-09-27 07:37:39
+49,338,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-11-25 16:49:00,2026-11-26 03:50:13
+50,343,odeme,Kartım reddedildi,yuksek,cozuldu,2026-11-01 15:57:00,2026-11-01 17:43:05
+51,350,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-11-03 13:55:00,2026-11-03 18:47:47
+52,362,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-10-25 16:55:00,2026-10-26 11:49:17
+53,369,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-09-23 14:43:00,2026-09-24 01:23:21
+54,373,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-04-26 13:23:00,2026-04-27 20:42:28
+55,377,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-05-15 21:23:00,2026-05-16 23:39:38
+56,385,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2025-12-17 09:16:00,2025-12-17 22:44:34
+57,387,odeme,Kartım reddedildi,yuksek,cozuldu,2026-10-25 23:00:00,2026-10-26 01:45:29
+58,396,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-11-20 11:41:00,2026-11-20 16:10:56
+59,397,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-11-29 12:30:00,2026-11-30 21:41:40
+60,404,hesap,Hesabımı kapatmak istiyorum,yuksek,cozuldu,2026-08-09 22:45:00,2026-08-10 01:56:58
+61,405,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-01-23 12:54:00,2026-01-24 07:14:26
+62,411,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-07-18 15:01:00,2026-07-20 13:16:39
+63,424,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2025-06-30 14:31:00,2025-07-01 02:17:49
+64,424,odeme,İade talebi,yuksek,cozuldu,2025-11-30 21:39:00,2025-12-01 18:02:26
+65,427,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-03-01 21:23:00,2026-03-07 19:41:32
+66,428,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2026-11-04 08:49:00,2026-11-05 06:47:48
+67,431,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-11-23 16:50:00,2026-11-23 22:03:43
+68,456,diger,Veri gizliliği hakkında soru,yuksek,cozuldu,2026-06-12 19:46:00,2026-06-13 03:51:56
+69,464,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2026-07-28 12:56:00,2026-08-02 10:55:23
+70,473,diger,Kurumsal fatura bilgisi,yuksek,cozuldu,2026-07-18 14:15:00,2026-07-18 15:23:15
+71,478,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2025-11-28 19:56:00,2025-11-28 22:26:31
+72,485,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-01 15:42:00,2026-10-01 22:25:01
+73,494,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-12-16 09:44:00,2025-12-16 23:55:35
+74,494,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-01-31 10:55:00,2026-02-01 11:11:16
+75,494,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-10-02 12:27:00,2026-10-02 19:06:55
+76,495,kota,Token kotam erken doldu,normal,cozuldu,2025-12-09 15:11:00,2025-12-10 09:35:48
+77,505,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-31 09:11:00,2026-02-01 22:10:52
+78,510,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-01-31 19:58:00,2026-02-01 19:04:29
+79,512,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-01 12:59:00,2026-05-05 06:15:09
+80,512,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-02 22:35:00,2026-10-04 05:49:38
+81,513,kota,Token kotam erken doldu,normal,cozuldu,2025-08-29 19:39:00,2025-08-30 02:21:26
+82,513,kota,Token kotam erken doldu,normal,cozuldu,2026-02-21 14:10:00,2026-02-26 08:29:44
+83,513,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-04-20 08:09:00,2026-04-21 01:53:57
+84,513,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-09 12:05:00,2026-06-11 01:41:54
+85,519,kota,Token kotam erken doldu,normal,cozuldu,2026-05-10 16:11:00,2026-05-11 04:26:03
+86,519,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-01 18:26:00,2026-07-03 11:41:07
+87,520,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-02-20 09:38:00,2026-02-22 02:40:31
+88,525,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-03-27 22:20:00,2026-03-28 07:47:00
+89,528,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-21 20:05:00,2026-10-23 15:09:32
+90,532,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-07-15 16:56:00,2026-07-16 18:33:03
+91,534,kota,Token kotam erken doldu,normal,cozuldu,2025-06-12 09:17:00,2025-06-13 13:05:53
+92,534,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2025-07-09 21:23:00,2025-07-14 13:41:01
+93,536,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-12-03 20:58:00,2026-12-05 21:53:24
+94,546,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-13 09:10:00,2026-07-18 08:22:22
+95,549,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-18 12:27:00,2026-04-22 18:56:39
+96,553,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-08-02 16:23:00,2026-08-03 01:32:08
+97,553,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-14 08:22:00,2026-11-15 00:46:49
+98,554,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-01-23 17:31:00,2026-01-24 03:54:27
+99,554,kota,Token kotam erken doldu,yuksek,cozuldu,2026-05-08 16:31:00,2026-05-08 23:41:50
+100,554,kota,Token kotam erken doldu,normal,cozuldu,2026-11-27 08:06:00,2026-11-28 18:11:02
+101,559,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-11-22 15:09:00,2025-11-22 20:19:27
+102,559,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-10-05 22:07:00,2026-10-06 16:18:29
+103,565,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-21 16:19:00,2026-07-22 09:13:33
+104,571,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-03-03 10:57:00,2026-03-04 23:15:46
+105,574,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-12-02 20:36:00,2026-12-03 14:09:53
+106,583,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-27 11:02:00,2026-10-27 17:40:57
+107,584,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-12-01 18:57:00,2025-12-03 01:53:33
+108,585,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-03-03 16:13:00,2025-03-04 11:54:24
+109,585,hesap,E-posta adresimi değiştirmek istiyorum,yuksek,cozuldu,2026-02-12 10:11:00,2026-02-12 14:57:26
+110,587,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-19 08:56:00,2026-08-20 04:52:33
+111,588,kota,Token kotam erken doldu,normal,cozuldu,2025-10-15 16:02:00,2025-10-17 10:28:41
+112,589,kota,Token kotam erken doldu,yuksek,cozuldu,2025-06-03 14:04:00,2025-06-04 04:56:47
+113,594,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-02-18 19:47:00,2025-02-18 23:42:45
+114,594,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-04-05 12:43:00,2025-04-06 00:16:56
+115,594,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-06-25 21:24:00,2025-06-27 22:57:32
+116,599,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2026-08-09 21:48:00,2026-08-10 07:23:58
+117,600,kota,Token kotam erken doldu,normal,cozuldu,2025-10-21 15:46:00,2025-10-23 13:31:57
+118,600,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-21 20:06:00,2026-02-23 03:26:10
+119,610,odeme,Kartım reddedildi,yuksek,cozuldu,2026-11-18 21:08:00,2026-11-19 05:30:22
+120,616,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-16 12:00:00,2025-12-17 05:16:28
+121,617,kota,Token kotam erken doldu,yuksek,cozuldu,2026-01-02 11:54:00,2026-01-02 18:13:28
+122,617,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-10-13 20:05:00,2026-10-14 21:38:57
+123,619,kota,Token kotam erken doldu,normal,cozuldu,2026-01-06 19:03:00,2026-01-07 22:18:40
+124,619,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-07 18:53:00,2026-06-08 15:09:20
+125,619,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-07-22 20:39:00,2026-07-23 14:44:54
+126,631,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-07 13:25:00,2026-08-07 22:05:31
+127,642,kota,Token kotam erken doldu,normal,cozuldu,2025-08-04 12:36:00,2025-08-05 00:55:18
+128,642,kota,Token kotam erken doldu,normal,cozuldu,2026-04-26 13:27:00,2026-04-28 14:45:49
+129,650,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-05-04 13:06:00,2025-05-05 19:48:42
+130,654,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-07-16 22:27:00,2026-07-17 04:37:30
+131,656,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-11 19:54:00,2026-10-12 00:08:44
+132,656,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-12-05 22:15:00,2026-12-06 12:33:15
+133,660,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-03-17 16:44:00,2026-03-19 09:47:28
+134,661,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-05-30 10:39:00,2026-05-31 06:18:59
+135,667,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-25 13:19:00,2026-11-26 11:23:11
+136,677,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-26 15:55:00,2026-05-27 13:23:53
+137,677,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-09-30 10:44:00,2026-09-30 17:13:44
+138,680,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-25 08:44:00,2026-04-27 12:30:43
+139,681,diger,Yeni özellik önerisi,dusuk,cozuldu,2025-12-09 21:49:00,2025-12-11 13:24:29
+140,686,teknik,Uygulama çok yavaş,normal,cozuldu,2026-06-19 22:45:00,2026-06-21 15:56:24
+141,688,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-11-01 13:01:00,2026-11-02 01:19:40
+142,698,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-13 10:47:00,2026-05-13 17:10:53
+143,698,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-03 16:33:00,2026-07-04 11:08:28
+144,702,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-05-06 12:17:00,2025-05-07 08:29:11
+145,710,kota,Token kotam erken doldu,normal,cozuldu,2025-03-15 20:11:00,2025-03-16 13:31:40
+146,711,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-06-28 17:30:00,2026-06-29 13:37:01
+147,713,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-10 08:37:00,2026-09-11 13:16:58
+148,717,odeme,İade talebi,yuksek,cozuldu,2026-02-22 12:00:00,2026-02-22 16:40:54
+149,717,odeme,İade talebi,yuksek,cozuldu,2026-10-20 15:15:00,2026-10-20 17:00:54
+150,718,teknik,Uygulama çok yavaş,normal,cozuldu,2026-07-14 09:27:00,2026-07-14 15:12:51
+151,723,kota,Token kotam erken doldu,normal,cozuldu,2026-06-04 13:20:00,2026-06-05 04:11:04
+152,735,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-04-10 21:14:00,2026-04-19 03:19:42
+153,743,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-23 20:58:00,2026-04-25 00:41:15
+154,753,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-20 15:54:00,2026-10-21 03:16:01
+155,754,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-03-27 15:58:00,2026-03-28 20:59:38
+156,757,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-02 19:32:00,2026-09-08 03:33:25
+157,758,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-17 12:51:00,2026-10-18 14:27:27
+158,762,kota,Token kotam erken doldu,normal,cozuldu,2026-11-16 14:06:00,2026-11-19 10:16:29
+159,763,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-10-27 21:19:00,2026-11-01 02:40:25
+160,767,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-03-28 09:11:00,2026-03-28 17:28:13
+161,768,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-08-26 13:33:00,2025-08-28 05:53:51
+162,768,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-12-12 18:40:00,2025-12-13 02:19:35
+163,768,odeme,İade talebi,yuksek,cozuldu,2026-01-13 12:48:00,2026-01-13 14:35:22
+164,768,kota,Token kotam erken doldu,normal,cozuldu,2026-03-21 15:54:00,2026-03-23 07:21:35
+165,773,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-03-15 09:42:00,2026-03-15 14:34:38
+166,775,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2025-10-15 21:40:00,2025-10-16 07:14:22
+167,775,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-14 21:56:00,2026-05-15 05:18:45
+168,775,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-23 16:05:00,2026-09-24 22:14:22
+169,780,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2025-11-12 21:48:00,2025-11-14 03:47:56
+170,790,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-10 20:00:00,2026-04-12 09:07:27
+171,800,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-11-22 21:33:00,2026-12-06 03:38:55
+172,803,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-20 15:02:00,2026-10-21 22:53:44
+173,814,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-07 14:35:00,2026-09-10 06:13:22
+174,814,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-23 16:35:00,2026-10-25 17:02:08
+175,816,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2025-11-07 14:17:00,2025-11-11 12:41:26
+176,824,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-09 12:23:00,2026-04-11 00:35:16
+177,824,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-24 18:32:00,2026-06-25 14:00:56
+178,824,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-27 12:07:00,2026-09-27 23:12:16
+179,827,kota,Token kotam erken doldu,dusuk,islemde,2026-12-09 10:14:00,
+180,828,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-01-11 15:45:00,2026-01-12 01:53:56
+181,828,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-10 11:36:00,2026-05-10 17:21:25
+182,828,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-09-18 12:45:00,2026-09-20 06:06:54
+183,834,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-04-30 08:41:00,2026-05-02 21:54:04
+184,835,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-06-01 18:49:00,2026-06-04 00:49:59
+185,846,hesap,Ekip üyesi ekleyemiyorum,normal,cozuldu,2026-08-02 09:06:00,2026-08-02 22:51:11
+186,846,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-08-26 17:15:00,2026-08-28 06:02:40
+187,848,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-11-28 13:30:00,2026-11-28 18:43:59
+188,849,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-10-19 18:49:00,2025-10-20 20:31:53
+189,854,kota,Token kotam erken doldu,dusuk,cozuldu,2026-07-15 18:05:00,2026-08-03 11:25:07
+190,862,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-09 17:45:00,2026-09-10 16:14:10
+191,868,kota,Token kotam erken doldu,normal,cozuldu,2026-12-02 17:10:00,2026-12-04 03:41:46
+192,872,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-04 16:08:00,2026-07-05 00:46:32
+193,874,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2025-12-30 21:41:00,2026-01-02 03:24:58
+194,875,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-26 18:43:00,2026-11-27 12:24:56
+195,879,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-11-10 16:13:00,2025-11-11 19:00:26
+196,879,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-11-19 11:51:00,2025-11-19 21:45:31
+197,879,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-13 11:55:00,2026-03-15 08:19:04
+198,887,kota,Token kotam erken doldu,normal,cozuldu,2025-05-18 15:18:00,2025-05-18 23:39:47
+199,887,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-03-09 20:00:00,2026-03-11 08:45:18
+200,890,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-02-05 21:53:00,2026-02-06 03:15:47
+201,896,odeme,Kartım reddedildi,yuksek,cozuldu,2026-04-18 15:47:00,2026-04-18 23:32:19
+202,900,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-07-28 11:35:00,2026-07-30 02:41:09
+203,914,odeme,İade talebi,yuksek,cozuldu,2026-11-03 21:39:00,2026-11-04 12:43:07
+204,915,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-15 08:36:00,2026-09-15 20:08:25
+205,916,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-04 09:53:00,2026-09-07 14:42:09
+206,916,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-02 16:26:00,2026-10-10 09:27:33
+207,917,kota,Token kotam erken doldu,normal,cozuldu,2026-07-13 10:20:00,2026-07-13 21:07:31
+208,917,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-07 21:23:00,2026-09-09 02:17:42
+209,917,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-09-20 15:49:00,2026-09-21 03:52:31
+210,923,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-05-15 08:15:00,2026-05-16 02:28:21
+211,924,teknik,Dosya yükleme başarısız,normal,cozuldu,2025-10-23 21:36:00,2025-10-25 18:33:48
+212,925,kota,Token kotam erken doldu,normal,cozuldu,2026-11-28 13:03:00,2026-11-29 02:08:14
+213,927,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-11-21 13:21:00,2025-11-23 01:56:11
+214,929,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-04-11 11:09:00,2026-04-11 18:36:33
+215,929,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-09-23 15:10:00,2026-09-26 05:02:46
+216,930,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-09-02 08:32:00,2025-09-03 16:35:05
+217,931,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-03-08 10:45:00,2026-03-09 08:21:45
+218,931,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-10-29 15:37:00,2026-11-01 15:47:43
+219,935,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-04 13:37:00,2026-11-05 01:48:56
+220,942,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-11 21:59:00,2026-11-15 16:54:29
+221,946,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-14 16:31:00,2026-08-14 22:05:42
+222,948,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2025-08-18 20:07:00,2025-08-20 04:24:36
+223,960,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-07 10:27:00,2026-05-13 05:25:07
+224,961,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-05-07 08:20:00,2025-05-08 17:38:12
+225,965,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-11-27 19:15:00,2025-11-30 17:05:01
+226,965,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-02-09 22:10:00,2026-02-13 00:37:05
+227,967,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-05 13:06:00,2025-08-06 16:56:42
+228,967,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2026-05-17 09:54:00,2026-05-22 17:26:01
+229,969,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-09-04 16:48:00,2026-09-05 02:42:52
+230,969,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-10-16 17:24:00,2026-10-17 09:58:24
+231,980,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2025-08-12 18:17:00,2025-08-14 20:27:56
+232,980,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-02-07 18:04:00,2026-02-09 23:14:13
+233,983,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-08-25 17:44:00,2026-08-27 03:37:57
+234,985,kota,Günlük mesaj limitine takıldım,normal,acik,2026-12-10 17:00:00,
+235,993,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-05-01 20:34:00,2026-05-04 16:26:13
+236,1003,odeme,İade talebi,yuksek,cozuldu,2026-02-15 20:32:00,2026-02-16 03:28:21
+237,1011,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-24 20:06:00,2026-05-25 21:33:40
+238,1011,kota,Token kotam erken doldu,yuksek,cozuldu,2026-06-23 12:00:00,2026-06-23 14:49:36
+239,1012,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-07-13 11:48:00,2026-07-17 19:24:04
+240,1012,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2026-11-19 09:31:00,2026-11-20 10:44:14
+241,1016,odeme,İade talebi,yuksek,cozuldu,2026-12-07 20:57:00,2026-12-08 10:28:18
+242,1019,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-05-24 09:43:00,2026-05-24 16:45:58
+243,1022,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-14 14:58:00,2026-05-14 19:36:43
+244,1025,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-04-28 10:27:00,2025-04-29 17:09:29
+245,1025,kota,Token kotam erken doldu,normal,cozuldu,2026-07-26 14:09:00,2026-07-27 04:21:59
+246,1025,kota,Günlük mesaj limitine takıldım,dusuk,islemde,2026-11-24 11:37:00,
+247,1037,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-21 12:10:00,2026-05-22 10:26:51
+248,1037,kota,Token kotam erken doldu,normal,cozuldu,2026-08-24 19:10:00,2026-08-25 16:47:55
+249,1037,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-11-09 10:17:00,2026-11-12 03:14:58
+250,1037,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-29 14:18:00,2026-11-30 16:44:13
+251,1043,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-11-13 16:56:00,2026-11-13 23:36:34
+252,1046,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-08 09:24:00,2026-09-09 03:33:27
+253,1052,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2026-07-01 11:14:00,2026-07-02 17:24:30
+254,1061,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-05-18 20:31:00,2026-05-18 23:07:04
+255,1062,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-09-22 15:44:00,2025-09-22 22:37:35
+256,1062,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2025-10-08 20:50:00,2025-10-18 22:26:51
+257,1062,kota,Token kotam erken doldu,normal,cozuldu,2025-12-23 12:46:00,2025-12-24 06:34:24
+258,1062,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-13 15:07:00,2026-06-14 06:44:14
+259,1063,kota,Token kotam erken doldu,normal,cozuldu,2026-10-30 09:46:00,2026-10-30 16:19:36
+260,1066,kota,Token kotam erken doldu,normal,cozuldu,2026-12-07 11:45:00,2026-12-07 20:33:31
+261,1076,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-06 10:33:00,2026-05-07 17:30:52
+262,1076,kota,Token kotam erken doldu,normal,cozuldu,2026-06-16 16:26:00,2026-06-17 00:06:29
+263,1085,odeme,Kartım reddedildi,yuksek,cozuldu,2025-08-12 16:12:00,2025-08-12 21:57:02
+264,1091,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-05-03 17:07:00,2026-05-06 03:35:01
+265,1097,kota,Token kotam erken doldu,dusuk,cozuldu,2026-10-26 12:01:00,2026-10-29 01:16:04
+266,1097,kota,Token kotam erken doldu,normal,cozuldu,2026-11-24 17:23:00,2026-11-25 10:05:43
+267,1097,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-11-22 10:58:00,2026-11-23 07:11:33
+268,1100,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-22 22:47:00,2026-04-25 00:52:40
+269,1107,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-10-23 10:22:00,2026-10-24 06:26:41
+270,1111,kota,Token kotam erken doldu,normal,cozuldu,2025-12-26 21:28:00,2025-12-27 02:23:19
+271,1112,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-07-12 08:50:00,2026-07-12 16:40:12
+272,1114,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-11-14 19:45:00,2025-11-15 11:48:09
+273,1114,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-10 08:25:00,2025-12-11 10:39:34
+274,1114,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-03-01 10:57:00,2026-03-01 12:21:55
+275,1114,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-20 17:56:00,2026-05-21 00:51:52
+276,1114,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-16 12:23:00,2026-11-17 15:20:52
+277,1115,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-11 22:48:00,2026-03-13 01:09:06
+278,1116,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-26 21:24:00,2026-02-27 23:10:06
+279,1119,odeme,Kartım reddedildi,yuksek,cozuldu,2026-12-07 14:38:00,2026-12-07 22:55:33
+280,1124,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-27 09:39:00,2026-05-28 00:56:47
+281,1128,teknik,Görsel üretme hata veriyor,dusuk,cozuldu,2026-04-29 22:00:00,2026-05-10 11:02:51
+282,1131,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-17 12:42:00,2026-06-18 01:18:50
+283,1131,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-15 17:42:00,2026-09-16 10:08:14
+284,1133,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2025-12-31 08:07:00,2025-12-31 09:29:49
+285,1133,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-06-09 20:16:00,2026-06-11 21:04:49
+286,1137,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-05-09 21:36:00,2026-05-12 20:35:09
+287,1137,teknik,Uygulama çok yavaş,normal,cozuldu,2026-06-03 22:54:00,2026-06-06 04:10:28
+288,1144,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-19 13:54:00,2026-11-19 23:17:22
+289,1145,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-09-07 20:45:00,2026-09-10 02:41:42
+290,1146,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-06-12 20:54:00,2026-06-26 07:54:02
+291,1147,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2026-10-20 17:08:00,2026-10-22 00:05:10
+292,1149,kota,Token kotam erken doldu,normal,cozuldu,2025-08-13 09:03:00,2025-08-13 17:46:19
+293,1151,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2025-09-19 10:15:00,2025-09-19 17:35:18
+294,1163,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-13 19:24:00,2026-11-15 01:13:11
+295,1164,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-29 14:56:00,2026-03-29 19:30:09
+296,1167,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-11-07 20:29:00,2026-11-08 21:15:28
+297,1168,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-26 14:06:00,2026-06-27 19:45:50
+298,1169,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2025-08-03 12:20:00,2025-08-04 01:39:07
+299,1169,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-07-10 21:52:00,2026-07-12 11:35:27
+300,1171,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-29 18:11:00,2026-10-30 03:16:26
+301,1171,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-10-30 09:33:00,2026-10-31 09:12:10
+302,1179,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-20 17:44:00,2026-11-20 22:44:52
+303,1180,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-07-19 10:03:00,2026-07-19 16:45:07
+304,1181,kota,Token kotam erken doldu,normal,cozuldu,2026-10-23 12:44:00,2026-10-24 02:37:06
+305,1182,kota,Token kotam erken doldu,normal,cozuldu,2026-04-26 15:44:00,2026-04-26 23:07:45
+306,1182,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-15 10:32:00,2026-05-15 21:45:46
+307,1183,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-04-24 11:56:00,2026-04-25 03:08:25
+308,1189,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-29 11:42:00,2026-07-30 08:09:22
+309,1189,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-12 10:40:00,2026-09-12 19:39:06
+310,1193,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2025-09-16 17:23:00,2025-09-22 14:51:18
+311,1199,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-08-21 17:30:00,2026-08-23 19:44:44
+312,1205,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-09-09 14:17:00,2025-09-10 10:38:51
+313,1209,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2025-11-21 18:38:00,2025-11-23 04:16:51
+314,1215,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-01-06 11:54:00,2026-01-06 22:47:48
+315,1222,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-09-12 14:34:00,2025-09-17 09:04:24
+316,1222,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-06 15:27:00,2026-04-07 04:50:16
+317,1224,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-28 13:15:00,2025-08-30 23:48:17
+318,1224,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-09-09 12:42:00,2025-09-11 08:52:27
+319,1224,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-11-13 17:35:00,2025-11-14 08:58:51
+320,1224,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-13 08:39:00,2026-02-14 06:24:41
+321,1224,kota,Token kotam erken doldu,dusuk,cozuldu,2026-06-09 16:40:00,2026-06-12 20:13:50
+322,1224,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-01 21:02:00,2026-07-02 16:32:13
+323,1224,kota,Token kotam erken doldu,normal,cozuldu,2026-10-24 16:42:00,2026-10-25 18:02:27
+324,1229,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-21 22:16:00,2026-05-22 04:06:47
+325,1233,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-11-26 15:21:00,2025-11-27 03:15:25
+326,1235,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-11-05 08:10:00,2026-11-12 12:39:08
+327,1247,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-04-12 18:50:00,2026-04-12 22:05:03
+328,1247,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-07 14:56:00,2026-08-08 09:37:08
+329,1250,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-04-17 11:55:00,2026-04-18 04:37:40
+330,1251,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2025-12-29 20:40:00,2025-12-30 14:18:50
+331,1254,odeme,İade talebi,yuksek,cozuldu,2026-07-16 12:28:00,2026-07-16 17:00:55
+332,1257,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-07-13 14:06:00,2026-07-14 14:54:47
+333,1259,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-12-07 19:31:00,2026-12-08 02:26:51
+334,1261,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-18 08:02:00,2026-10-18 14:23:18
+335,1277,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-13 08:32:00,2026-07-14 22:39:51
+336,1283,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-05-09 08:42:00,2026-05-09 15:23:27
+337,1283,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-23 10:37:00,2026-11-23 23:38:32
+338,1299,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-15 12:04:00,2026-02-15 23:40:13
+339,1299,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-11-14 09:10:00,2026-11-17 12:48:43
+340,1300,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-10-19 18:53:00,2026-10-20 14:47:45
+341,1315,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-02 12:56:00,2026-06-04 06:18:18
+342,1328,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-30 15:50:00,2026-07-31 03:49:42
+343,1331,odeme,Kartım reddedildi,yuksek,cozuldu,2025-02-22 08:41:00,2025-02-23 08:52:43
+344,1331,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-02-22 19:57:00,2026-02-23 01:30:38
+345,1346,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-16 13:05:00,2026-06-17 02:46:55
+346,1347,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-17 21:43:00,2026-11-18 04:27:49
+347,1350,kota,Token kotam erken doldu,normal,cozuldu,2026-08-28 08:49:00,2026-08-29 11:55:54
+348,1369,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2025-12-25 21:42:00,2025-12-26 06:48:30
+349,1369,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-01-20 20:13:00,2026-01-21 14:27:47
+350,1377,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-01-24 21:47:00,2026-01-28 18:20:21
+351,1383,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-10-24 08:04:00,2025-10-25 03:38:53
+352,1383,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-13 15:51:00,2026-01-13 18:47:47
+353,1383,kota,Token kotam erken doldu,normal,cozuldu,2026-10-28 14:13:00,2026-10-31 17:06:03
+354,1401,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-06-27 19:05:00,2026-06-28 00:34:38
+355,1403,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-05-05 22:21:00,2026-05-09 01:11:42
+356,1404,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-17 22:57:00,2026-09-19 04:29:36
+357,1407,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-24 19:17:00,2026-07-26 01:57:31
+358,1414,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-05-28 19:00:00,2026-05-28 22:50:33
+359,1417,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-04-30 08:21:00,2026-05-01 02:49:40
+360,1418,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-04-21 21:08:00,2026-04-23 06:40:43
+361,1422,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-05-23 11:00:00,2026-05-24 10:22:46
+362,1422,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-10 08:12:00,2026-10-12 02:59:25
+363,1423,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-11-21 10:09:00,2026-11-21 20:19:15
+364,1424,kota,Token kotam erken doldu,normal,cozuldu,2026-03-27 20:38:00,2026-03-28 17:12:16
+365,1425,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-10-21 14:14:00,2026-10-21 18:56:41
+366,1431,odeme,Kartım reddedildi,yuksek,cozuldu,2026-08-30 22:48:00,2026-08-31 03:07:42
+367,1431,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-09-14 15:43:00,2026-09-15 21:59:11
+368,1432,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-11-21 10:13:00,2026-11-21 16:42:42
+369,1434,odeme,Kartım reddedildi,yuksek,cozuldu,2026-11-09 21:40:00,2026-11-10 02:31:04
+370,1438,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-11-17 14:33:00,2026-11-17 22:23:30
+371,1449,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-29 20:30:00,2026-11-30 05:46:02
+372,1451,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-09-03 10:00:00,2025-09-04 20:47:46
+373,1451,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-02-06 10:38:00,2026-02-10 05:41:25
+374,1451,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-04-13 09:34:00,2026-04-13 23:16:30
+375,1451,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-07 12:16:00,2026-07-08 18:47:38
+376,1451,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-11 16:56:00,2026-08-14 19:06:36
+377,1453,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-09-13 19:24:00,2026-09-13 23:41:56
+378,1457,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-08 09:38:00,2026-04-10 06:04:25
+379,1457,kota,Token kotam erken doldu,normal,cozuldu,2026-05-29 13:35:00,2026-05-30 17:40:22
+380,1457,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-30 13:03:00,2026-07-02 12:43:59
+381,1459,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-06 10:25:00,2026-11-07 21:20:51
+382,1459,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-25 09:39:00,2026-11-26 14:55:15
+383,1462,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-10-16 18:43:00,2025-10-17 06:13:10
+384,1480,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-12-06 18:23:00,2025-12-07 23:57:19
+385,1499,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-01-18 17:39:00,2026-01-19 03:58:55
+386,1501,kota,Token kotam erken doldu,normal,cozuldu,2026-05-30 16:17:00,2026-05-31 21:03:34
+387,1511,kota,Token kotam erken doldu,normal,cozuldu,2026-10-26 15:44:00,2026-11-01 19:49:41
+388,1513,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-02-27 11:21:00,2025-02-28 10:49:35
+389,1513,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-30 16:38:00,2026-05-01 15:33:52
+390,1513,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-05-20 14:11:00,2026-05-23 06:31:07
+391,1517,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-15 18:41:00,2026-11-16 21:33:36
+392,1523,diger,API dokümantasyonu talebi,dusuk,cozuldu,2025-11-04 09:15:00,2025-11-22 12:24:22
+393,1523,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-11-08 22:47:00,2026-11-13 07:59:59
+394,1531,kota,Token kotam erken doldu,normal,cozuldu,2026-11-06 22:44:00,2026-11-08 23:48:31
+395,1538,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-08-30 21:31:00,2026-08-31 02:56:40
+396,1539,odeme,Kartım reddedildi,yuksek,cozuldu,2026-09-29 14:55:00,2026-09-29 17:25:25
+397,1539,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-20 21:36:00,2026-11-21 17:11:38
+398,1542,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-14 11:49:00,2026-11-14 20:08:02
+399,1543,teknik,Görsel üretme hata veriyor,normal,cozuldu,2025-09-28 17:35:00,2025-09-29 16:01:15
+400,1543,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-11-29 09:12:00,2025-11-30 15:18:20
+401,1543,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-12-06 18:33:00,2026-12-07 06:28:41
+402,1544,kota,Token kotam erken doldu,dusuk,cozuldu,2026-10-29 21:14:00,2026-11-02 08:23:12
+403,1544,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-11-25 11:17:00,2026-11-26 07:09:50
+404,1545,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-12-06 16:57:00,2026-12-08 11:29:38
+405,1548,odeme,Kartım reddedildi,yuksek,cozuldu,2026-08-18 16:40:00,2026-08-18 22:50:35
+406,1554,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-07 18:56:00,2026-05-08 18:07:59
+407,1557,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-02 20:29:00,2026-11-03 04:09:51
+408,1561,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2025-10-28 19:06:00,2025-10-28 20:27:29
+409,1561,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-30 14:01:00,2026-05-31 07:09:35
+410,1568,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-01-17 09:26:00,2026-01-18 04:46:55
+411,1573,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-10 09:05:00,2026-08-12 06:38:00
+412,1573,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2026-12-05 16:13:00,2026-12-06 03:01:46
+413,1577,kota,Token kotam erken doldu,normal,cozuldu,2026-04-18 10:07:00,2026-04-20 00:52:40
+414,1577,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-05-18 10:12:00,2026-05-21 13:48:04
+415,1577,kota,Token kotam erken doldu,normal,cozuldu,2026-05-23 10:41:00,2026-05-23 18:26:55
+416,1577,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-07 19:22:00,2026-10-08 09:04:37
+417,1577,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-27 13:13:00,2026-11-28 02:48:15
+418,1578,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-07 22:32:00,2026-07-08 05:48:10
+419,1588,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-09-15 08:29:00,2026-09-22 14:48:29
+420,1591,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2025-06-25 22:11:00,2025-06-27 21:20:25
+421,1593,kota,Token kotam erken doldu,normal,cozuldu,2026-11-27 14:51:00,2026-11-29 05:15:37
+422,1595,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-10-03 11:53:00,2026-10-14 17:47:41
+423,1598,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-24 17:38:00,2026-09-25 04:47:41
+424,1601,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-08-02 09:50:00,2026-08-05 21:14:38
+425,1607,kota,Token kotam erken doldu,normal,cozuldu,2026-01-03 19:34:00,2026-01-05 12:38:27
+426,1608,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-03-30 10:29:00,2026-03-31 02:29:26
+427,1611,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-27 10:58:00,2026-10-28 10:52:12
+428,1615,diger,Kurumsal fatura bilgisi,normal,cozuldu,2026-07-26 10:59:00,2026-07-26 16:32:42
+429,1616,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-09-27 15:53:00,2026-10-01 09:36:12
+430,1620,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-06-21 14:13:00,2025-06-22 01:43:16
+431,1620,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-09-21 16:06:00,2026-09-26 02:48:51
+432,1622,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2025-07-16 19:08:00,2025-07-24 12:18:26
+433,1626,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-09 16:29:00,2026-06-10 17:00:19
+434,1630,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-20 10:26:00,2026-09-25 00:59:18
+435,1637,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-25 21:30:00,2026-05-26 13:14:37
+436,1644,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2025-07-09 17:28:00,2025-07-10 21:10:22
+437,1644,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-07-11 18:24:00,2026-07-12 12:05:47
+438,1644,kota,Token kotam erken doldu,normal,cozuldu,2026-08-20 11:45:00,2026-08-22 02:54:51
+439,1645,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-16 08:50:00,2026-04-18 00:18:04
+440,1645,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-08-14 15:01:00,2026-08-15 19:31:49
+441,1645,kota,Token kotam erken doldu,normal,cozuldu,2026-11-08 09:00:00,2026-11-09 06:28:08
+442,1651,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-08-07 18:54:00,2026-08-09 15:15:33
+443,1652,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-11-08 15:00:00,2026-11-09 13:27:34
+444,1655,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2026-03-11 08:04:00,2026-03-12 17:38:46
+445,1656,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-07-12 12:29:00,2026-07-14 04:10:39
+446,1656,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-10-02 19:05:00,2026-10-05 04:31:30
+447,1660,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-05-06 21:15:00,2025-05-07 01:17:43
+448,1660,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-31 14:12:00,2026-06-01 03:03:13
+449,1667,kota,Token kotam erken doldu,normal,cozuldu,2025-12-06 10:26:00,2025-12-06 20:41:54
+450,1669,kota,Token kotam erken doldu,dusuk,cozuldu,2026-06-03 08:50:00,2026-06-06 22:14:19
+451,1677,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-25 12:14:00,2026-09-27 10:05:35
+452,1680,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-08-25 21:10:00,2025-08-26 13:44:58
+453,1692,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-07-11 12:38:00,2026-07-11 20:26:25
+454,1693,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-12-10 18:05:00,2025-12-11 07:23:39
+455,1693,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-06-24 20:07:00,2026-06-25 06:55:35
+456,1697,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-20 09:50:00,2026-11-22 00:37:49
+457,1699,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-26 22:08:00,2026-05-28 03:35:04
+458,1707,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-06 20:30:00,2026-10-07 05:59:45
+459,1714,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-23 10:11:00,2026-10-23 20:32:39
+460,1715,kota,Token kotam erken doldu,normal,cozuldu,2026-05-11 20:20:00,2026-05-16 02:38:49
+461,1715,kota,Token kotam erken doldu,normal,cozuldu,2026-08-22 10:33:00,2026-08-23 06:50:48
+462,1717,kota,Token kotam erken doldu,normal,cozuldu,2026-10-13 14:17:00,2026-10-14 14:48:59
+463,1719,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-11-05 22:55:00,2025-11-07 16:51:00
+464,1719,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-09-28 12:49:00,2026-10-01 02:12:12
+465,1720,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-26 17:10:00,2026-05-27 08:13:42
+466,1720,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-06-11 12:53:00,2026-06-11 23:37:37
+467,1720,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-28 12:33:00,2026-09-02 01:14:56
+468,1722,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-07 15:53:00,2026-10-08 18:00:58
+469,1723,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-09-25 12:10:00,2026-09-25 21:07:48
+470,1726,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-06-17 17:24:00,2026-06-18 11:17:58
+471,1728,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-18 16:07:00,2026-10-20 15:32:28
+472,1731,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-02-09 19:06:00,2026-02-11 04:58:01
+473,1736,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-04-26 12:20:00,2026-04-27 03:11:21
+474,1742,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2025-07-09 10:21:00,2025-07-09 13:38:40
+475,1742,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-09-25 12:22:00,2026-09-29 11:43:57
+476,1745,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-05-05 22:33:00,2026-05-08 14:54:13
+477,1748,odeme,Kartım reddedildi,yuksek,cozuldu,2025-09-14 12:25:00,2025-09-15 04:05:22
+478,1748,odeme,İade talebi,yuksek,cozuldu,2026-02-16 09:14:00,2026-02-16 11:05:59
+479,1753,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-21 15:55:00,2026-03-29 20:11:52
+480,1754,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-21 15:25:00,2026-11-22 01:36:16
+481,1758,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-17 14:02:00,2026-09-18 09:41:49
+482,1767,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-06 20:01:00,2026-01-07 18:33:20
+483,1767,kota,Token kotam erken doldu,normal,cozuldu,2026-03-11 16:38:00,2026-03-13 10:03:37
+484,1774,kota,Token kotam erken doldu,normal,cozuldu,2025-01-26 20:57:00,2025-01-27 16:10:26
+485,1774,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-03-20 08:22:00,2025-03-25 13:30:58
+486,1774,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-02-24 14:07:00,2026-03-03 05:34:28
+487,1775,hesap,İki adımlı doğrulama sorunu,yuksek,cozuldu,2026-11-09 09:12:00,2026-11-10 02:40:49
+488,1778,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-09 15:40:00,2026-06-10 05:00:12
+489,1778,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-27 13:50:00,2026-07-28 00:24:11
+490,1778,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-14 10:23:00,2026-11-17 20:08:25
+491,1779,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-03-10 12:11:00,2026-03-11 01:56:47
+492,1782,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-08 12:45:00,2026-09-09 21:36:52
+493,1802,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-07-26 10:13:00,2025-07-27 01:13:00
+494,1803,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-02-23 10:22:00,2026-02-24 09:28:01
+495,1806,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-09-04 17:27:00,2026-09-05 04:21:04
+496,1809,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-03-10 09:40:00,2026-03-11 04:48:57
+497,1814,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-03-14 21:56:00,2026-03-15 13:23:33
+498,1823,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-20 17:20:00,2026-02-21 11:05:14
+499,1825,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-23 12:37:00,2026-02-23 22:22:49
+500,1830,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-03-24 20:05:00,2026-03-24 23:13:26
+501,1832,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-02-13 21:48:00,2026-02-15 11:05:41
+502,1832,hesap,Ekip üyesi ekleyemiyorum,normal,islemde,2026-12-10 14:47:00,
+503,1841,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-12-09 08:44:00,2025-12-09 22:37:57
+504,1841,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-16 21:19:00,2026-01-17 22:55:50
+505,1841,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-06-21 20:28:00,2026-06-26 14:50:13
+506,1842,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-01-31 21:29:00,2026-02-03 03:22:36
+507,1842,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-07 09:55:00,2026-04-08 16:21:52
+508,1847,kota,Token kotam erken doldu,yuksek,cozuldu,2026-01-05 14:57:00,2026-01-05 20:23:08
+509,1854,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-02-25 20:04:00,2026-02-26 05:40:45
+510,1854,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-02 20:32:00,2026-05-03 14:26:19
+511,1856,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-10-27 17:58:00,2026-10-29 10:11:50
+512,1857,kota,Token kotam erken doldu,normal,cozuldu,2026-11-21 14:08:00,2026-11-22 14:13:19
+513,1859,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-16 17:18:00,2026-10-17 13:49:22
+514,1869,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-10-31 12:40:00,2026-11-03 13:16:30
+515,1871,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-26 16:44:00,2026-10-27 23:42:53
+516,1877,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-11-12 10:12:00,2026-11-12 11:56:07
+517,1880,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-21 14:24:00,2026-07-21 18:00:25
+518,1891,kota,Token kotam erken doldu,dusuk,cozuldu,2026-09-25 17:02:00,2026-10-04 04:35:06
+519,1892,kota,Token kotam erken doldu,yuksek,cozuldu,2025-07-16 10:24:00,2025-07-16 23:09:49
+520,1894,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-01-18 15:50:00,2026-01-18 21:17:42
+521,1909,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-26 20:29:00,2026-09-27 13:50:55
+522,1915,kota,Token kotam erken doldu,normal,cozuldu,2026-10-16 16:16:00,2026-10-17 12:26:29
+523,1916,kota,Token kotam erken doldu,normal,cozuldu,2026-02-03 21:24:00,2026-02-04 19:49:36
+524,1926,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-28 11:02:00,2026-07-29 22:02:36
+525,1929,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-08-09 15:32:00,2026-08-11 23:41:36
+526,1929,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-04 16:19:00,2026-11-05 09:20:51
+527,1932,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-03-28 22:31:00,2025-04-07 05:16:15
+528,1932,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2025-04-20 12:08:00,2025-04-20 17:30:40
+529,1933,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-03-19 21:42:00,2026-03-22 08:16:32
+530,1940,kota,Token kotam erken doldu,normal,cozuldu,2025-03-25 13:08:00,2025-03-26 18:04:04
+531,1943,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-07-13 22:06:00,2026-07-15 12:55:44
+532,1945,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-10-04 15:51:00,2025-10-05 05:39:56
+533,1947,odeme,İade talebi,yuksek,cozuldu,2025-10-05 15:51:00,2025-10-06 02:39:48
+534,1952,odeme,Kartım reddedildi,yuksek,cozuldu,2026-10-17 12:02:00,2026-10-17 16:53:38
+535,1956,odeme,İade talebi,yuksek,cozuldu,2026-07-24 08:59:00,2026-07-24 15:35:36
+536,1958,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-10-06 09:49:00,2026-10-08 11:25:32
+537,1963,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-06-08 14:50:00,2026-06-08 20:53:51
+538,1968,kota,Token kotam erken doldu,normal,cozuldu,2025-11-22 08:28:00,2025-11-24 12:12:06
+539,1976,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-20 22:46:00,2026-06-21 23:29:00
+540,1976,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-23 19:59:00,2026-06-25 19:11:38
+541,1984,teknik,Dosya yükleme başarısız,yuksek,cozuldu,2026-01-26 22:34:00,2026-01-27 02:44:06
+542,1985,kota,Token kotam erken doldu,normal,cozuldu,2026-05-17 15:19:00,2026-05-19 20:41:09
+543,1985,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-07-29 14:17:00,2026-08-01 17:44:21
+544,1985,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-09 22:30:00,2026-09-10 06:05:20
+545,1988,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-01 18:11:00,2026-09-02 09:32:06
+546,1993,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-12 13:06:00,2026-08-16 15:25:14
+547,1997,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-03-28 10:34:00,2026-03-29 19:27:40
+548,2003,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-11-18 18:10:00,2026-11-19 06:48:01
+549,2008,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-11-05 11:54:00,2026-11-08 12:28:26
+550,2010,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-03 18:57:00,2026-05-05 11:11:55
+551,2018,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-08-25 17:29:00,2026-08-26 22:53:05
+552,2019,odeme,Kartım reddedildi,yuksek,cozuldu,2026-11-28 12:23:00,2026-11-28 19:03:38
+553,2028,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-25 18:17:00,2026-06-26 20:16:34
+554,2028,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-19 18:53:00,2026-09-21 07:20:46
+555,2028,kota,Token kotam erken doldu,normal,cozuldu,2026-11-26 19:54:00,2026-11-27 05:48:25
+556,2032,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-12 14:03:00,2026-07-14 08:30:48
+557,2034,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-12-03 11:43:00,2026-12-04 23:54:23
+558,2035,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-05 16:45:00,2026-10-06 00:15:42
+559,2037,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-12-06 21:56:00,2026-12-08 05:14:34
+560,2045,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-09-28 12:15:00,2026-09-29 10:06:49
+561,2055,kota,Token kotam erken doldu,normal,cozuldu,2026-07-19 15:31:00,2026-07-20 01:48:28
+562,2058,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-10-28 09:54:00,2026-10-28 22:09:22
+563,2058,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-30 14:29:00,2026-12-01 15:19:01
+564,2060,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-10-16 16:47:00,2025-10-17 06:57:02
+565,2060,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-16 18:48:00,2026-01-18 21:57:51
+566,2068,kota,Kota kullanımım yanlış görünüyor,normal,acik,2026-12-10 17:00:00,
+567,2069,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-09-26 20:01:00,2026-09-29 10:49:52
+568,2071,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-09-14 13:05:00,2026-09-16 04:30:49
+569,2072,kota,Token kotam erken doldu,normal,cozuldu,2026-11-25 12:23:00,2026-11-25 20:36:39
+570,2076,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-06 19:32:00,2026-02-07 12:07:27
+571,2080,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-17 16:51:00,2025-12-18 05:42:23
+572,2085,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-09-21 09:20:00,2026-09-22 07:34:01
+573,2088,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-03-31 09:14:00,2026-04-01 22:06:05
+574,2089,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-12-03 12:07:00,2026-12-04 12:03:06
+575,2091,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-11-13 17:43:00,2026-11-14 09:10:06
+576,2093,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-29 17:12:00,2026-05-03 04:12:38
+577,2096,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2025-10-28 10:06:00,2025-10-28 12:38:48
+578,2097,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2025-11-24 11:51:00,2025-12-02 13:45:40
+579,2109,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2025-07-25 17:52:00,2025-07-25 22:51:28
+580,2118,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-21 14:33:00,2026-09-23 17:06:51
+581,2119,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2025-11-04 10:12:00,2025-11-09 14:23:44
+582,2124,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-29 20:59:00,2026-09-30 13:36:00
+583,2135,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-09 16:19:00,2026-05-10 13:48:32
+584,2136,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-07-23 22:20:00,2026-07-24 04:36:43
+585,2139,kota,Kotamı artırabilir miyim?,normal,acik,2026-12-10 11:00:00,
+586,2144,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-05 10:32:00,2026-08-06 05:50:46
+587,2146,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-06-14 10:57:00,2026-06-14 22:17:49
+588,2148,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-18 09:27:00,2026-05-19 14:23:40
+589,2156,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-04-05 15:17:00,2026-04-06 07:45:07
+590,2157,kota,Token kotam erken doldu,yuksek,cozuldu,2025-11-14 15:04:00,2025-11-15 02:05:46
+591,2158,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-11-08 20:34:00,2026-11-19 10:15:14
+592,2159,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-07-30 15:09:00,2026-08-03 23:20:07
+593,2160,kota,Token kotam erken doldu,normal,cozuldu,2025-08-27 15:47:00,2025-08-28 09:16:18
+594,2160,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-10-28 08:31:00,2025-10-29 13:10:33
+595,2160,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-11-09 10:54:00,2026-11-11 19:24:21
+596,2176,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-26 16:04:00,2026-06-28 01:35:19
+597,2179,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2025-11-12 19:44:00,2025-11-15 14:44:24
+598,2188,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-10-23 17:56:00,2025-10-25 15:44:17
+599,2188,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-26 16:58:00,2026-05-27 04:07:24
+600,2188,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-12 22:17:00,2026-06-13 06:20:19
+601,2189,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-04-23 21:56:00,2026-04-24 04:47:45
+602,2191,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-01-21 19:20:00,2026-01-21 23:12:06
+603,2191,kota,Token kotam erken doldu,normal,cozuldu,2026-05-28 09:39:00,2026-05-28 16:05:31
+604,2195,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-02-20 19:52:00,2026-02-22 08:03:13
+605,2198,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-02-24 22:59:00,2026-02-25 11:51:37
+606,2198,kota,Token kotam erken doldu,normal,cozuldu,2026-06-30 18:52:00,2026-07-01 05:05:51
+607,2198,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-09-06 16:10:00,2026-09-12 19:53:02
+608,2200,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-08-20 17:39:00,2026-08-20 20:41:32
+609,2204,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-10-07 13:22:00,2026-10-09 20:59:00
+610,2222,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-08 22:16:00,2026-05-09 20:00:58
+611,2224,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-11-10 09:35:00,2026-11-11 17:50:29
+612,2229,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-16 22:29:00,2026-05-17 12:43:46
+613,2229,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-16 14:56:00,2026-06-17 16:34:55
+614,2232,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2025-10-09 21:58:00,2025-10-11 05:07:45
+615,2232,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-05-26 09:19:00,2026-05-27 03:21:29
+616,2233,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-01-02 19:29:00,2026-01-08 19:13:10
+617,2233,kota,Token kotam erken doldu,normal,cozuldu,2026-02-21 09:02:00,2026-02-21 16:22:45
+618,2233,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-14 10:01:00,2026-07-18 16:11:18
+619,2233,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-06 20:47:00,2026-10-07 09:39:58
+620,2240,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-10-01 14:19:00,2026-10-04 21:16:02
+621,2242,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-04 16:25:00,2026-09-07 03:28:31
+622,2251,kota,Token kotam erken doldu,normal,cozuldu,2025-11-21 17:04:00,2025-11-23 17:28:39
+623,2255,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-07 15:02:00,2026-10-07 22:56:28
+624,2255,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-10-30 22:44:00,2026-11-01 13:15:54
+625,2260,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-03-08 15:28:00,2026-03-10 22:05:04
+626,2269,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-01-20 11:01:00,2026-01-27 21:47:11
+627,2270,kota,Token kotam erken doldu,normal,cozuldu,2026-10-05 18:46:00,2026-10-06 19:56:03
+628,2274,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-27 19:16:00,2026-01-29 01:38:37
+629,2274,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-05 16:41:00,2026-03-16 07:06:31
+630,2274,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-11-13 22:00:00,2026-11-14 17:31:40
+631,2275,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2025-09-09 22:49:00,2025-09-11 23:20:40
+632,2278,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-26 13:51:00,2026-08-28 12:08:01
+633,2288,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-03-26 08:35:00,2026-03-29 02:22:06
+634,2294,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2025-07-30 16:42:00,2025-07-30 17:14:53
+635,2294,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-10-06 17:40:00,2025-10-07 12:27:16
+636,2295,odeme,İade talebi,yuksek,cozuldu,2026-03-17 15:51:00,2026-03-17 19:12:18
+637,2315,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-07-14 16:07:00,2025-07-15 05:46:53
+638,2318,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-28 22:23:00,2026-07-01 09:42:11
+639,2320,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-12-02 20:21:00,2026-12-08 02:29:43
+640,2325,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-23 18:11:00,2026-02-23 23:45:39
+641,2327,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2025-12-02 14:21:00,2025-12-02 23:45:16
+642,2327,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-05-13 11:35:00,2026-05-14 04:20:03
+643,2327,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-08-01 18:59:00,2026-08-03 08:38:34
+644,2327,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-18 19:38:00,2026-10-21 15:56:27
+645,2328,kota,Token kotam erken doldu,normal,cozuldu,2025-03-01 16:37:00,2025-03-03 10:30:37
+646,2328,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2025-08-24 13:59:00,2025-08-24 22:11:54
+647,2329,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-10-25 16:24:00,2026-10-25 22:16:26
+648,2339,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-06 17:17:00,2026-07-08 02:44:27
+649,2339,kota,Token kotam erken doldu,normal,cozuldu,2026-11-28 11:16:00,2026-11-29 09:39:28
+650,2344,kota,Token kotam erken doldu,normal,cozuldu,2026-01-03 08:31:00,2026-01-04 20:24:01
+651,2344,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-05-20 13:13:00,2026-05-20 16:18:02
+652,2353,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-27 08:38:00,2025-08-27 15:03:17
+653,2357,kota,Token kotam erken doldu,normal,cozuldu,2026-11-17 15:30:00,2026-11-18 11:24:00
+654,2361,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-04-17 14:29:00,2025-04-20 19:22:42
+655,2361,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-01-21 14:47:00,2026-01-23 01:52:29
+656,2361,odeme,İade talebi,yuksek,cozuldu,2026-05-07 09:57:00,2026-05-07 14:52:51
+657,2369,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-06-26 15:00:00,2026-06-26 17:42:47
+658,2374,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2026-02-23 14:21:00,2026-02-25 20:19:26
+659,2375,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-25 12:20:00,2026-03-27 00:45:12
+660,2380,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-09-30 10:43:00,2025-10-01 03:03:08
+661,2380,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-12-13 17:01:00,2025-12-14 06:04:44
+662,2380,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-17 19:19:00,2026-05-18 02:28:11
+663,2380,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-06-05 17:26:00,2026-06-07 06:57:31
+664,2398,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-12-02 15:48:00,2026-12-02 18:54:59
+665,2401,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-28 12:48:00,2025-08-29 21:18:51
+666,2408,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-18 12:11:00,2026-11-20 11:08:16
+667,2420,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-28 12:37:00,2026-05-03 09:55:02
+668,2425,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-12 21:44:00,2025-08-13 17:01:55
+669,2425,kota,Token kotam erken doldu,normal,cozuldu,2025-10-21 14:09:00,2025-10-24 02:24:03
+670,2437,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-05-27 20:29:00,2026-05-29 13:06:13
+671,2441,kota,Token kotam erken doldu,normal,cozuldu,2025-08-14 19:01:00,2025-08-15 08:42:51
+672,2441,kota,Token kotam erken doldu,normal,cozuldu,2026-01-15 16:26:00,2026-01-16 02:47:31
+673,2441,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-05-28 17:41:00,2026-05-29 22:54:30
+674,2441,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-28 08:23:00,2026-06-29 03:37:29
+675,2441,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-18 08:54:00,2026-07-19 02:34:45
+676,2441,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-29 17:55:00,2026-10-01 03:04:27
+677,2441,kota,Token kotam erken doldu,normal,cozuldu,2026-11-10 16:29:00,2026-11-11 11:10:58
+678,2444,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-02-21 20:09:00,2026-02-22 00:19:36
+679,2446,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-04-02 14:11:00,2025-04-04 21:44:16
+680,2448,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-01-15 22:26:00,2026-01-17 01:00:07
+681,2448,kota,Token kotam erken doldu,normal,cozuldu,2026-07-14 19:56:00,2026-07-15 09:47:30
+682,2450,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-08-27 08:39:00,2026-08-27 14:29:07
+683,2459,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-05-13 21:08:00,2026-05-14 05:20:41
+684,2459,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-15 18:40:00,2026-07-16 14:47:38
+685,2467,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-02-09 11:02:00,2026-02-11 23:14:08
+686,2475,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-02-22 17:04:00,2026-02-24 00:44:22
+687,2475,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-18 21:39:00,2026-06-19 06:42:00
+688,2490,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-12-09 09:32:00,2026-12-10 13:45:11
+689,2491,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-06 20:00:00,2026-07-11 05:18:01
+690,2491,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-10-09 18:55:00,2026-10-10 05:54:32
+691,2494,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-20 20:56:00,2026-11-22 08:29:17
+692,2501,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-06 16:50:00,2025-08-09 04:56:11
+693,2503,hesap,Ekip üyesi ekleyemiyorum,normal,cozuldu,2026-09-29 15:50:00,2026-09-29 19:21:28
+694,2510,kota,Token kotam erken doldu,dusuk,cozuldu,2025-10-07 16:01:00,2025-10-09 08:44:46
+695,2510,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-14 14:16:00,2026-07-16 04:27:51
+696,2518,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-08-01 13:06:00,2026-08-01 21:05:46
+697,2519,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2025-10-17 14:32:00,2025-10-18 22:29:28
+698,2521,kota,Token kotam erken doldu,normal,cozuldu,2026-04-16 12:05:00,2026-04-17 03:29:25
+699,2530,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-12-04 20:43:00,2026-12-05 03:58:10
+700,2532,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-24 18:13:00,2026-09-25 01:37:24
+701,2535,kota,Token kotam erken doldu,normal,cozuldu,2026-03-25 19:19:00,2026-03-26 17:05:16
+702,2536,odeme,İade talebi,yuksek,cozuldu,2025-11-02 11:01:00,2025-11-02 17:52:32
+703,2538,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-08-06 08:36:00,2026-08-07 11:07:35
+704,2539,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-08-13 16:12:00,2026-08-18 21:40:30
+705,2545,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-10-08 18:12:00,2025-10-09 17:36:27
+706,2546,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-12 08:02:00,2026-11-13 08:30:59
+707,2547,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-06-03 22:02:00,2025-06-04 15:02:27
+708,2550,kota,Token kotam erken doldu,normal,cozuldu,2026-10-10 13:21:00,2026-10-13 05:00:26
+709,2553,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2025-11-29 09:36:00,2025-12-02 17:42:35
+710,2555,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-05-31 12:18:00,2025-05-31 23:31:25
+711,2555,kota,Token kotam erken doldu,normal,cozuldu,2025-08-17 16:40:00,2025-08-18 23:00:23
+712,2555,kota,Token kotam erken doldu,normal,cozuldu,2025-09-27 19:03:00,2025-09-28 14:14:19
+713,2555,odeme,Kartım reddedildi,yuksek,cozuldu,2026-03-13 16:05:00,2026-03-14 23:19:29
+714,2556,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-03 09:21:00,2026-10-04 05:51:19
+715,2562,kota,Token kotam erken doldu,normal,cozuldu,2026-09-08 11:17:00,2026-09-09 02:03:01
+716,2564,kota,Token kotam erken doldu,normal,cozuldu,2026-10-17 12:27:00,2026-10-19 16:09:40
+717,2565,kota,Token kotam erken doldu,normal,cozuldu,2026-08-02 22:47:00,2026-08-03 16:53:00
+718,2565,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-07-28 17:08:00,2026-07-31 21:17:32
+719,2565,kota,Token kotam erken doldu,normal,cozuldu,2026-09-24 13:04:00,2026-09-28 05:19:20
+720,2571,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-19 22:53:00,2026-07-20 21:45:30
+721,2571,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-21 14:16:00,2026-08-22 00:55:32
+722,2572,kota,Token kotam erken doldu,normal,cozuldu,2026-08-05 10:14:00,2026-08-05 16:21:26
+723,2572,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-22 17:05:00,2026-09-22 19:24:23
+724,2575,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-18 11:45:00,2026-06-19 20:18:14
+725,2576,kota,Token kotam erken doldu,normal,cozuldu,2026-09-05 20:48:00,2026-09-06 07:19:39
+726,2583,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-05-01 14:21:00,2025-05-03 07:50:20
+727,2596,kota,Token kotam erken doldu,normal,cozuldu,2026-10-12 09:49:00,2026-10-13 02:45:38
+728,2604,odeme,Kartım reddedildi,yuksek,cozuldu,2026-03-18 13:03:00,2026-03-18 19:45:01
+729,2605,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-06-30 12:53:00,2025-07-01 04:31:22
+730,2605,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-12-28 18:30:00,2025-12-29 02:20:49
+731,2605,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-30 19:29:00,2026-08-31 13:40:26
+732,2614,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-22 13:45:00,2026-01-23 11:04:34
+733,2614,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-03-27 15:40:00,2026-04-03 04:53:14
+734,2615,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-05-11 14:06:00,2026-05-12 09:06:48
+735,2615,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-07-08 17:24:00,2026-07-09 02:42:59
+736,2617,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2025-09-23 15:04:00,2025-09-25 18:46:05
+737,2620,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-06-21 10:59:00,2026-06-22 12:23:47
+738,2629,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-02-18 20:39:00,2026-02-19 13:22:45
+739,2629,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-20 20:56:00,2026-05-22 10:47:47
+740,2639,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-01-16 11:47:00,2026-01-16 21:41:38
+741,2644,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-06-03 19:22:00,2026-06-05 11:28:12
+742,2646,kota,Token kotam erken doldu,yuksek,cozuldu,2025-07-14 20:16:00,2025-07-15 06:12:19
+743,2646,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-09-26 19:17:00,2025-09-27 05:17:28
+744,2652,kota,Token kotam erken doldu,normal,cozuldu,2025-05-12 19:39:00,2025-05-13 18:48:36
+745,2653,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-07-21 08:32:00,2026-07-24 18:12:09
+746,2664,kota,Token kotam erken doldu,normal,cozuldu,2025-12-15 16:07:00,2025-12-16 14:24:15
+747,2670,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-12 09:22:00,2026-04-12 17:35:53
+748,2670,kota,Token kotam erken doldu,normal,cozuldu,2026-07-30 20:34:00,2026-07-31 16:36:56
+749,2670,kota,Token kotam erken doldu,normal,cozuldu,2026-11-28 14:32:00,2026-11-29 05:46:39
+750,2675,kota,Token kotam erken doldu,normal,cozuldu,2026-02-05 22:56:00,2026-02-06 10:02:06
+751,2682,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-03 10:30:00,2026-11-04 03:37:55
+752,2685,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-09 15:08:00,2026-10-09 23:19:18
+753,2687,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-01 13:34:00,2026-11-03 17:57:07
+754,2691,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-14 17:17:00,2026-11-16 04:55:03
+755,2695,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-03-14 10:28:00,2026-03-14 15:30:16
+756,2698,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-23 09:27:00,2026-10-26 00:49:36
+757,2701,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-11-22 14:49:00,2026-11-30 22:23:27
+758,2704,hesap,Ekip üyesi ekleyemiyorum,normal,cozuldu,2026-05-24 18:20:00,2026-05-26 14:14:58
+759,2704,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-11 20:48:00,2026-07-12 16:05:28
+760,2704,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-26 12:18:00,2026-08-26 18:15:54
+761,2719,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-17 18:13:00,2026-08-19 09:50:40
+762,2721,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-15 16:14:00,2026-07-19 07:12:23
+763,2721,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-08 10:39:00,2026-08-08 17:10:02
+764,2722,diger,Yeni özellik önerisi,normal,cozuldu,2025-07-31 11:27:00,2025-08-02 21:07:45
+765,2728,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2025-12-18 08:28:00,2025-12-18 17:42:54
+766,2728,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-06-29 18:58:00,2026-07-02 19:54:37
+767,2730,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-18 09:53:00,2026-07-19 07:43:09
+768,2730,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-17 14:17:00,2026-11-17 22:06:52
+769,2733,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-02-06 11:38:00,2026-02-06 15:09:52
+770,2733,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-05-07 09:22:00,2026-05-08 12:08:38
+771,2733,kota,Token kotam erken doldu,normal,cozuldu,2026-12-04 12:17:00,2026-12-05 05:28:21
+772,2736,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-07-22 13:11:00,2025-07-23 19:43:53
+773,2736,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-04-07 08:25:00,2026-04-07 11:03:32
+774,2736,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-12 22:54:00,2026-06-13 09:40:33
+775,2739,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-05-19 18:48:00,2026-05-22 00:19:29
+776,2741,kota,Token kotam erken doldu,normal,cozuldu,2026-07-03 22:31:00,2026-07-04 14:39:06
+777,2742,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-07-01 16:05:00,2026-07-03 03:33:47
+778,2743,kota,Token kotam erken doldu,normal,cozuldu,2026-09-05 10:43:00,2026-09-05 18:24:33
+779,2745,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-26 18:51:00,2026-08-29 01:44:27
+780,2755,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-04-20 18:50:00,2026-04-23 00:38:08
+781,2756,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-11 09:19:00,2026-06-11 23:12:51
+782,2756,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-16 10:21:00,2026-07-17 01:10:29
+783,2758,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-30 13:11:00,2026-05-01 00:14:45
+784,2759,teknik,Yanıtlar yarıda kesiliyor,dusuk,islemde,2026-12-09 20:12:00,
+785,2765,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-08-29 21:11:00,2026-08-30 09:31:03
+786,2770,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-08-18 16:39:00,2026-08-19 12:45:24
+787,2776,kota,Token kotam erken doldu,normal,cozuldu,2025-05-07 15:37:00,2025-05-07 22:13:14
+788,2776,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2025-08-03 11:21:00,2025-08-08 13:46:15
+789,2777,kota,Token kotam erken doldu,normal,cozuldu,2026-03-05 21:06:00,2026-03-06 04:04:36
+790,2777,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-07-09 20:33:00,2026-07-10 19:00:48
+791,2781,kota,Token kotam erken doldu,normal,cozuldu,2025-12-25 20:08:00,2025-12-29 02:01:44
+792,2786,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-07-30 09:47:00,2026-07-31 22:24:48
+793,2787,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-03 17:52:00,2026-07-03 21:29:52
+794,2787,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-31 15:58:00,2026-09-01 04:05:08
+795,2795,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-13 19:27:00,2026-11-14 02:44:40
+796,2796,kota,Token kotam erken doldu,normal,cozuldu,2026-07-13 15:17:00,2026-07-14 02:18:37
+797,2796,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-21 20:53:00,2026-09-22 04:36:27
+798,2799,kota,Kotamı artırabilir miyim?,dusuk,islemde,2026-12-10 10:54:00,
+799,2816,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-12-04 19:35:00,2026-12-06 10:51:33
+800,2817,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2025-11-10 11:36:00,2025-11-10 19:41:09
+801,2818,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-12-01 17:22:00,2026-12-03 08:43:26
+802,2820,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-06-28 22:58:00,2025-07-01 05:02:03
+803,2820,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2025-07-22 21:24:00,2025-07-23 19:33:18
+804,2820,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-09-23 15:59:00,2025-09-26 01:54:36
+805,2820,teknik,Sesli sohbet çalışmıyor,dusuk,cozuldu,2026-05-01 10:52:00,2026-05-02 14:58:29
+806,2820,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-06 10:55:00,2026-06-07 12:52:43
+807,2822,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2025-12-03 12:57:00,2025-12-04 15:51:20
+808,2826,kota,Token kotam erken doldu,normal,cozuldu,2026-09-15 13:11:00,2026-09-16 06:45:34
+809,2827,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-03-20 22:19:00,2026-03-21 01:55:01
+810,2831,kota,Token kotam erken doldu,normal,cozuldu,2026-09-05 18:22:00,2026-09-07 12:40:27
+811,2833,kota,Token kotam erken doldu,normal,cozuldu,2026-04-03 17:55:00,2026-04-04 08:34:52
+812,2841,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2025-06-29 22:20:00,2025-06-30 01:44:25
+813,2841,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-08-04 16:05:00,2025-08-05 01:52:52
+814,2841,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-07-28 16:28:00,2026-07-28 18:56:29
+815,2846,kota,Token kotam erken doldu,normal,cozuldu,2026-04-27 14:29:00,2026-04-28 16:55:46
+816,2846,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-15 15:03:00,2026-05-16 07:32:08
+817,2846,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-31 13:39:00,2026-11-02 07:06:49
+818,2847,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-06-29 21:57:00,2026-07-06 13:27:43
+819,2848,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-04 17:36:00,2026-11-05 07:50:54
+820,2854,kota,Token kotam erken doldu,normal,cozuldu,2026-02-19 08:58:00,2026-02-20 01:43:24
+821,2858,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-04-21 10:33:00,2026-04-21 20:30:01
+822,2858,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-01 21:04:00,2026-06-04 19:21:33
+823,2858,kota,Token kotam erken doldu,normal,cozuldu,2026-11-20 21:50:00,2026-11-23 18:20:02
+824,2868,odeme,Kartım reddedildi,yuksek,cozuldu,2026-10-19 08:11:00,2026-10-19 14:38:01
+825,2872,odeme,Kartım reddedildi,yuksek,cozuldu,2026-12-07 12:25:00,2026-12-08 05:26:52
+826,2878,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-07-03 20:53:00,2026-07-09 06:51:08
+827,2879,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-12-07 18:53:00,2026-12-08 01:31:03
+828,2896,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-06-12 10:02:00,2025-06-13 00:18:02
+829,2896,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-25 10:45:00,2026-07-26 07:03:04
+830,2896,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-12 15:45:00,2026-11-13 09:04:29
+831,2898,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-09-19 20:32:00,2025-09-20 11:12:40
+832,2898,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-14 15:41:00,2026-07-17 02:32:41
+833,2902,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-06-27 18:17:00,2026-06-28 00:50:16
+834,2903,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-12-11 09:19:00,2025-12-11 14:16:47
+835,2912,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-08-19 09:44:00,2026-08-19 14:55:24
+836,2915,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2025-11-01 11:51:00,2025-11-11 16:10:20
+837,2916,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-02-27 16:31:00,2026-02-28 01:04:12
+838,2916,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-08-21 12:01:00,2026-08-22 02:38:23
+839,2923,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-04-23 09:18:00,2026-04-24 01:44:42
+840,2923,kota,Token kotam erken doldu,normal,cozuldu,2026-07-18 17:18:00,2026-07-19 03:38:56
+841,2926,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2026-11-20 21:51:00,2026-11-22 02:04:15
+842,2929,kota,Token kotam erken doldu,normal,cozuldu,2026-10-29 13:57:00,2026-10-29 20:12:46
+843,2932,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-07-21 19:28:00,2026-07-24 14:42:22
+844,2932,kota,Token kotam erken doldu,normal,cozuldu,2026-09-27 08:59:00,2026-09-28 04:04:35
+845,2934,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-01-28 11:39:00,2026-01-29 17:51:59
+846,2938,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-14 13:36:00,2026-09-16 19:11:11
+847,2941,odeme,Kartım reddedildi,yuksek,cozuldu,2026-11-08 17:43:00,2026-11-08 21:18:42
+848,2944,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-11-21 11:22:00,2025-11-22 05:13:51
+849,2959,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-05-16 15:08:00,2025-05-17 02:51:39
+850,2963,kota,Token kotam erken doldu,normal,cozuldu,2026-04-17 09:54:00,2026-04-19 00:55:07
+851,2965,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-09-17 13:11:00,2026-09-21 06:10:37
+852,2967,kota,Token kotam erken doldu,normal,cozuldu,2025-10-11 17:41:00,2025-10-13 17:48:30
+853,2967,kota,Token kotam erken doldu,normal,cozuldu,2025-11-16 11:09:00,2025-11-20 01:25:49
+854,2967,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-26 08:59:00,2026-10-27 05:02:10
+855,2969,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-06-15 21:27:00,2026-06-18 20:56:40
+856,2970,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-27 08:30:00,2026-08-28 23:20:16
+857,2970,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-13 14:17:00,2026-11-14 08:10:16
+858,2979,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-10-22 16:42:00,2025-10-23 03:43:42
+859,2979,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-12-28 21:35:00,2025-12-29 00:45:38
+860,2979,kota,Token kotam erken doldu,normal,cozuldu,2026-05-16 22:55:00,2026-05-17 08:23:42
+861,2980,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-09-02 21:20:00,2026-09-05 21:13:55
+862,2991,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-10-15 20:04:00,2026-10-20 14:56:35
+863,2996,kota,Token kotam erken doldu,normal,cozuldu,2026-05-14 09:25:00,2026-05-15 00:47:22
+864,2996,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-08-25 15:01:00,2026-08-25 22:03:19
+865,2996,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-11-14 14:43:00,2026-11-14 18:11:16
+866,2997,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-01-27 22:05:00,2026-01-29 11:41:18
+867,2997,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-13 11:50:00,2026-06-15 00:19:37
+868,2998,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-03 20:44:00,2026-04-04 23:45:07
+869,2998,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-05-07 09:47:00,2026-05-12 16:52:28
+870,3016,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-02-11 21:11:00,2026-02-12 11:36:39
+871,3018,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-03-03 12:51:00,2026-03-03 18:30:57
+872,3018,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-05-23 20:13:00,2026-05-24 01:35:15
+873,3019,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-10-16 20:30:00,2026-10-17 21:20:40
+874,3030,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2025-11-07 17:10:00,2025-11-08 13:19:30
+875,3038,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2026-11-14 17:47:00,2026-11-16 05:19:59
+876,3043,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-08 12:07:00,2026-10-09 21:29:09
+877,3049,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2025-06-01 09:52:00,2025-06-02 11:00:34
+878,3049,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-10-20 13:24:00,2025-10-20 23:17:56
+879,3049,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-25 20:33:00,2025-12-26 05:38:11
+880,3059,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-11-12 10:01:00,2026-12-10 10:39:04
+881,3060,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-25 12:05:00,2026-09-26 00:42:10
+882,3067,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-27 18:45:00,2026-06-29 12:17:51
+883,3068,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-31 14:01:00,2026-08-01 06:57:30
+884,3072,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-11-30 20:40:00,2026-12-01 00:09:40
+885,3075,odeme,İade talebi,yuksek,cozuldu,2026-07-07 22:50:00,2026-07-08 04:36:23
+886,3077,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-27 09:40:00,2026-04-27 15:30:34
+887,3081,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-12 16:08:00,2026-09-16 02:20:14
+888,3082,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-01-12 11:59:00,2026-01-15 06:39:23
+889,3082,kota,Token kotam erken doldu,normal,cozuldu,2026-12-06 19:14:00,2026-12-07 04:20:29
+890,3083,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-24 11:53:00,2026-09-25 05:21:15
+891,3084,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-03 21:35:00,2026-10-04 17:08:52
+892,3086,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-04-13 15:12:00,2026-04-15 21:18:05
+893,3093,hesap,Hesabımı kapatmak istiyorum,normal,cozuldu,2026-04-23 12:08:00,2026-04-23 20:47:01
+894,3096,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-08-10 12:28:00,2025-08-10 23:02:10
+895,3096,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-07-25 15:43:00,2026-07-26 10:07:30
+896,3102,hesap,Hesabımı kapatmak istiyorum,dusuk,cozuldu,2026-09-22 14:00:00,2026-09-23 03:44:46
+897,3104,hesap,E-posta adresimi değiştirmek istiyorum,dusuk,cozuldu,2025-10-11 18:09:00,2025-10-16 04:03:57
+898,3113,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-03-05 21:23:00,2026-03-06 01:47:52
+899,3117,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-10-09 16:52:00,2026-10-09 22:56:00
+900,3121,kota,Token kotam erken doldu,normal,cozuldu,2026-09-12 13:10:00,2026-09-13 10:50:57
+901,3126,kota,Token kotam erken doldu,normal,cozuldu,2025-12-17 21:52:00,2025-12-19 10:36:53
+902,3126,kota,Token kotam erken doldu,yuksek,cozuldu,2026-05-13 20:10:00,2026-05-14 09:08:30
+903,3129,kota,Token kotam erken doldu,normal,cozuldu,2026-12-06 17:15:00,2026-12-07 19:09:43
+904,3131,hesap,Ekip üyesi ekleyemiyorum,normal,cozuldu,2026-06-10 12:12:00,2026-06-17 10:13:38
+905,3134,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-06-25 15:38:00,2025-06-26 02:47:38
+906,3134,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-10-07 09:04:00,2025-10-08 03:48:10
+907,3134,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-21 11:45:00,2026-04-22 08:55:28
+908,3134,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-28 09:46:00,2026-07-01 03:54:54
+909,3137,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-11-04 17:06:00,2026-11-06 14:26:54
+910,3138,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-02 16:22:00,2025-12-02 23:57:03
+911,3138,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-01-09 22:49:00,2026-01-11 23:45:18
+912,3138,hesap,Ekip üyesi ekleyemiyorum,dusuk,cozuldu,2026-11-16 22:43:00,2026-11-17 20:48:44
+913,3141,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-07-18 11:05:00,2026-07-18 18:17:33
+914,3142,odeme,İade talebi,yuksek,cozuldu,2026-04-12 16:25:00,2026-04-13 01:56:30
+915,3144,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-10 22:22:00,2026-02-11 08:10:46
+916,3144,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-17 16:12:00,2026-04-18 13:59:57
+917,3147,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2025-09-17 19:20:00,2025-09-18 03:27:26
+918,3155,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-05-03 20:11:00,2025-05-04 15:54:45
+919,3155,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-08-28 22:54:00,2026-09-01 04:17:54
+920,3155,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-16 10:51:00,2026-09-16 21:18:25
+921,3155,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-10-28 10:02:00,2026-10-28 11:58:59
+922,3155,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-29 19:59:00,2026-12-01 23:44:13
+923,3156,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-07-13 14:21:00,2026-08-17 13:00:13
+924,3156,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-24 12:36:00,2026-07-25 03:33:59
+925,3157,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-04-04 14:40:00,2026-04-06 20:45:56
+926,3167,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-27 12:03:00,2026-09-27 18:35:08
+927,3167,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-05 09:12:00,2026-10-06 03:55:49
+928,3176,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2025-09-03 22:05:00,2025-09-15 11:54:01
+929,3176,kota,Token kotam erken doldu,normal,cozuldu,2026-02-10 21:10:00,2026-02-11 22:48:30
+930,3182,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-07-09 22:33:00,2026-07-10 17:50:48
+931,3186,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-25 19:46:00,2026-09-26 01:14:04
+932,3188,kota,Token kotam erken doldu,dusuk,cozuldu,2026-09-16 11:25:00,2026-09-18 14:24:39
+933,3189,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-08 22:25:00,2026-09-09 11:21:59
+934,3192,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-05-09 10:22:00,2026-05-10 09:42:53
+935,3194,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-04-28 11:48:00,2026-04-29 02:11:04
+936,3194,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-06-02 21:35:00,2026-06-03 00:28:31
+937,3194,kota,Token kotam erken doldu,normal,cozuldu,2026-07-18 18:21:00,2026-07-19 06:20:13
+938,3195,hesap,Şifremi sıfırlayamıyorum,normal,cozuldu,2026-10-08 08:50:00,2026-10-11 05:50:41
+939,3196,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-08-07 18:27:00,2026-08-09 05:49:01
+940,3202,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-28 18:40:00,2026-07-29 14:18:54
+941,3205,teknik,Sesli sohbet çalışmıyor,normal,cozuldu,2026-09-01 13:24:00,2026-09-03 01:18:49
+942,3208,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-09 14:30:00,2026-06-10 13:59:18
+943,3210,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-08-09 12:38:00,2026-08-09 16:14:37
+944,3211,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-02-07 10:35:00,2026-02-08 20:32:37
+945,3211,odeme,Öğrenci indirimi uygulanmadı,yuksek,cozuldu,2026-09-11 17:50:00,2026-09-12 07:20:40
+946,3220,teknik,Dosya yükleme başarısız,normal,cozuldu,2025-09-07 19:41:00,2025-09-08 07:32:12
+947,3220,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-02 17:04:00,2026-09-04 14:20:29
+948,3221,hesap,E-posta adresimi değiştirmek istiyorum,normal,cozuldu,2026-09-05 13:31:00,2026-09-07 18:11:45
+949,3225,kota,Token kotam erken doldu,normal,cozuldu,2026-07-04 22:25:00,2026-07-05 11:59:59
+950,3229,kota,Token kotam erken doldu,normal,cozuldu,2026-11-28 17:13:00,2026-11-29 19:39:20
+951,3235,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-30 17:03:00,2026-05-31 22:59:47
+952,3247,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-05-18 19:19:00,2025-05-19 14:16:40
+953,3247,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-22 21:22:00,2026-04-23 06:14:49
+954,3252,odeme,Kartım reddedildi,yuksek,cozuldu,2025-05-29 08:05:00,2025-05-29 10:05:32
+955,3254,odeme,İade talebi,yuksek,cozuldu,2026-12-07 18:01:00,2026-12-07 22:56:50
+956,3262,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-19 10:29:00,2026-10-20 01:28:23
+957,3267,odeme,İade talebi,yuksek,cozuldu,2026-05-30 19:37:00,2026-05-30 23:33:10
+958,3272,diger,Kurumsal fatura bilgisi,dusuk,cozuldu,2026-02-04 21:27:00,2026-02-09 05:46:55
+959,3280,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2025-08-14 09:18:00,2025-08-15 09:44:28
+960,3281,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-12-14 10:40:00,2025-12-15 07:39:37
+961,3287,odeme,Kartım reddedildi,yuksek,cozuldu,2026-08-18 11:02:00,2026-08-18 13:36:16
+962,3290,diger,API dokümantasyonu talebi,dusuk,cozuldu,2026-10-25 21:58:00,2026-10-27 18:24:14
+963,3291,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-03-06 20:44:00,2026-03-07 17:24:36
+964,3292,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-11-20 09:38:00,2026-11-21 03:12:13
+965,3298,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-03-28 18:42:00,2026-03-29 11:48:18
+966,3301,diger,Veri gizliliği hakkında soru,normal,cozuldu,2026-11-15 22:33:00,2026-11-16 06:23:42
+967,3304,kota,Token kotam erken doldu,normal,cozuldu,2026-08-17 18:22:00,2026-08-18 12:32:42
+968,3307,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-02-20 16:46:00,2026-02-20 21:40:51
+969,3307,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-06-02 11:17:00,2026-06-06 01:05:31
+970,3311,kota,Token kotam erken doldu,normal,cozuldu,2026-10-25 08:29:00,2026-10-26 16:47:07
+971,3313,odeme,Kartım reddedildi,yuksek,cozuldu,2026-08-10 17:19:00,2026-08-11 19:08:41
+972,3329,kota,Token kotam erken doldu,normal,cozuldu,2026-12-09 16:52:00,2026-12-10 15:49:49
+973,3340,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2025-07-26 17:59:00,2025-07-26 18:29:00
+974,3340,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-06-17 19:00:00,2026-06-18 16:13:25
+975,3340,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-12-09 17:36:00,2026-12-10 12:14:40
+976,3344,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-05-05 14:48:00,2025-05-07 05:11:56
+977,3355,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-27 16:33:00,2026-11-30 21:21:27
+978,3356,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2025-09-23 13:40:00,2025-09-24 13:07:58
+979,3358,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-08 10:14:00,2026-10-11 21:14:43
+980,3369,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-12-04 18:08:00,2025-12-07 03:56:20
+981,3375,kota,Token kotam erken doldu,normal,cozuldu,2026-07-07 22:19:00,2026-07-08 10:44:26
+982,3376,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-08-21 12:40:00,2026-08-22 09:55:13
+983,3376,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-01 22:39:00,2026-09-04 00:26:06
+984,3376,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-30 13:40:00,2026-11-01 21:52:59
+985,3376,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-12-04 09:53:00,2026-12-06 02:08:42
+986,3377,kota,Token kotam erken doldu,normal,cozuldu,2026-10-03 21:51:00,2026-10-04 10:16:43
+987,3377,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-26 11:41:00,2026-10-27 18:34:39
+988,3381,hesap,Şifremi sıfırlayamıyorum,dusuk,cozuldu,2026-09-08 20:25:00,2026-09-10 10:48:07
+989,3385,kota,Token kotam erken doldu,normal,cozuldu,2026-10-12 10:27:00,2026-10-13 20:51:43
+990,3392,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-03 15:45:00,2026-07-03 23:59:37
+991,3400,kota,Token kotam erken doldu,normal,cozuldu,2025-12-17 20:55:00,2025-12-18 15:18:35
+992,3407,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-10-30 16:59:00,2026-10-30 18:24:00
+993,3414,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-08 09:46:00,2026-06-09 00:48:23
+994,3414,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-28 19:48:00,2026-07-01 09:18:41
+995,3420,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-11-23 23:00:00,2026-11-24 13:32:50
+996,3422,kota,Token kotam erken doldu,normal,cozuldu,2026-11-23 20:41:00,2026-11-25 21:32:03
+997,3425,hesap,İki adımlı doğrulama sorunu,dusuk,cozuldu,2026-11-20 10:51:00,2026-12-02 20:16:04
+998,3441,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2026-10-02 22:03:00,2026-10-04 05:03:26
+999,3442,kota,Token kotam erken doldu,normal,cozuldu,2026-09-14 16:55:00,2026-09-16 10:36:51
+1000,3445,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-11-15 19:40:00,2025-11-17 07:43:10
+1001,3445,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-10-12 13:58:00,2026-10-13 01:53:42
+1002,3447,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2025-02-21 22:16:00,2025-02-22 21:19:59
+1003,3447,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-04-07 17:53:00,2025-04-10 07:36:00
+1004,3447,kota,Token kotam erken doldu,normal,cozuldu,2025-05-01 14:24:00,2025-05-02 01:38:15
+1005,3447,kota,Token kotam erken doldu,normal,cozuldu,2026-07-24 15:02:00,2026-07-25 20:20:16
+1006,3451,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-08-14 21:05:00,2026-08-16 23:31:52
+1007,3457,kota,Token kotam erken doldu,dusuk,cozuldu,2025-09-15 12:44:00,2025-09-17 11:30:07
+1008,3466,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2025-04-18 19:00:00,2025-04-20 02:40:04
+1009,3466,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-13 18:07:00,2026-01-14 15:30:59
+1010,3470,teknik,Dosya yükleme başarısız,normal,cozuldu,2026-12-06 18:30:00,2026-12-08 11:33:31
+1011,3484,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-02-22 17:18:00,2026-02-22 21:27:01
+1012,3484,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-05-19 19:02:00,2026-05-20 02:45:08
+1013,3484,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-08-28 09:57:00,2026-08-29 18:27:12
+1014,3484,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-09-22 17:51:00,2026-09-23 16:22:57
+1015,3484,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-10-29 09:08:00,2026-10-31 04:48:33
+1016,3485,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-02-17 20:32:00,2026-02-19 13:26:25
+1017,3488,kota,Günlük mesaj limitine takıldım,yuksek,cozuldu,2026-11-08 18:53:00,2026-11-08 23:21:24
+1018,3493,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-08-17 19:38:00,2026-08-19 20:13:19
+1019,3493,kota,Token kotam erken doldu,normal,cozuldu,2026-09-26 10:32:00,2026-09-27 01:42:59
+1020,3504,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-10-01 16:26:00,2026-10-01 22:36:33
+1021,3510,teknik,Uygulama çok yavaş,normal,cozuldu,2025-03-15 10:59:00,2025-03-16 08:15:21
+1022,3510,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-05-24 09:38:00,2025-05-28 05:03:58
+1023,3527,teknik,Dosya yükleme başarısız,yuksek,cozuldu,2026-09-22 17:33:00,2026-09-22 22:43:14
+1024,3527,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-10-23 19:04:00,2026-10-25 02:45:50
+1025,3530,kota,Token kotam erken doldu,normal,cozuldu,2026-08-26 19:51:00,2026-08-27 05:15:47
+1026,3533,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-04-07 16:32:00,2026-04-09 08:48:23
+1027,3537,hesap,İki adımlı doğrulama sorunu,normal,cozuldu,2026-10-06 16:56:00,2026-10-06 22:36:33
+1028,3540,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-11-19 22:35:00,2025-11-24 20:21:21
+1029,3540,kota,Kotamı artırabilir miyim?,dusuk,cozuldu,2026-03-15 15:23:00,2026-03-16 06:02:30
+1030,3540,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-09-22 13:34:00,2026-09-22 19:24:36
+1031,3540,kota,Günlük mesaj limitine takıldım,dusuk,cozuldu,2026-11-13 14:18:00,2026-11-15 05:42:06
+1032,3541,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-06-17 14:58:00,2025-06-18 01:40:39
+1033,3541,kota,Token kotam erken doldu,yuksek,cozuldu,2025-08-24 13:08:00,2025-08-24 21:57:15
+1034,3541,kota,Token kotam erken doldu,normal,cozuldu,2026-01-02 16:31:00,2026-01-04 00:39:44
+1035,3556,kota,Kotamı artırabilir miyim?,normal,cozuldu,2025-07-08 12:55:00,2025-07-09 19:57:39
+1036,3559,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-07-02 12:01:00,2026-07-03 15:02:28
+1037,3572,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-06-21 16:12:00,2026-06-23 01:37:39
+1038,3584,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-04-03 12:47:00,2025-04-04 13:51:38
+1039,3584,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-09-09 09:18:00,2025-09-11 06:01:01
+1040,3585,kota,Kota kullanımım yanlış görünüyor,dusuk,cozuldu,2026-05-29 09:35:00,2026-05-30 14:10:49
+1041,3585,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-06-17 14:49:00,2026-06-18 23:14:04
+1042,3593,kota,Token kotam erken doldu,normal,cozuldu,2025-09-24 14:30:00,2025-09-25 11:16:18
+1043,3593,odeme,Kartım reddedildi,yuksek,cozuldu,2025-10-02 21:58:00,2025-10-03 04:37:58
+1044,3593,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-23 11:40:00,2025-12-23 23:20:41
+1045,3593,odeme,Ödeme alınamadı hatası,yuksek,cozuldu,2026-04-02 21:07:00,2026-04-03 00:41:13
+1046,3594,kota,Token kotam erken doldu,normal,cozuldu,2026-10-14 10:45:00,2026-10-15 19:35:08
+1047,3595,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-11-13 14:46:00,2026-11-14 09:20:15
+1048,3596,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2025-11-02 15:56:00,2025-11-03 06:06:20
+1049,3599,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-01 16:34:00,2026-07-03 04:33:47
+1050,3601,diger,Veri gizliliği hakkında soru,dusuk,cozuldu,2026-11-23 20:37:00,2026-11-24 05:56:09
+1051,3606,kota,Kota kullanımım yanlış görünüyor,yuksek,cozuldu,2026-01-18 18:13:00,2026-01-19 07:03:34
+1052,3609,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-08-26 22:33:00,2026-08-27 19:46:20
+1053,3609,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2026-09-04 17:09:00,2026-09-05 20:21:43
+1054,3614,kota,Kotamı artırabilir miyim?,yuksek,cozuldu,2026-10-30 22:35:00,2026-10-31 06:35:13
+1055,3627,kota,Günlük mesaj limitine takıldım,normal,cozuldu,2025-12-15 15:58:00,2025-12-16 04:31:31
+1056,3628,teknik,Yanıtlar yarıda kesiliyor,normal,cozuldu,2026-05-27 16:27:00,2026-05-28 00:55:31
+1057,3640,teknik,Mobil uygulamada oturum kapanıyor,normal,cozuldu,2026-12-06 12:28:00,2026-12-07 06:47:19
+1058,3645,teknik,Görsel üretme hata veriyor,normal,cozuldu,2026-09-01 16:33:00,2026-09-02 21:48:29
+1059,3656,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-03-03 13:50:00,2026-03-03 21:07:38
+1060,3658,kota,Token kotam erken doldu,normal,cozuldu,2026-04-28 12:43:00,2026-04-29 03:33:44
+1061,3658,odeme,İade talebi,yuksek,cozuldu,2026-09-10 18:38:00,2026-09-10 22:55:27
+1062,3660,kota,Token kotam erken doldu,dusuk,cozuldu,2026-09-17 18:45:00,2026-09-20 05:27:23
+1063,3660,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-10-06 15:43:00,2026-10-07 16:56:11
+1064,3661,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-01-04 19:54:00,2026-01-06 14:54:30
+1065,3662,kota,Kota kullanımım yanlış görünüyor,normal,cozuldu,2026-10-26 08:49:00,2026-10-27 11:52:10
+1066,3675,kota,Token kotam erken doldu,normal,cozuldu,2026-08-06 20:39:00,2026-08-07 14:06:50
+1067,3675,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-11-22 18:35:00,2026-11-23 06:23:05
+1068,3678,odeme,Faturam iki kez kesildi,yuksek,cozuldu,2026-09-18 21:49:00,2026-09-19 04:14:37
+1069,3680,kota,Kotamı artırabilir miyim?,normal,cozuldu,2026-07-12 22:11:00,2026-07-14 14:52:18
+1070,3681,diger,Yeni özellik önerisi,dusuk,cozuldu,2026-11-18 08:28:00,2026-11-20 15:40:44
