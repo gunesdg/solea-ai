@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* Yüklenen tasarımdaki yazı tipleri ve animasyonlar (SoleaDashboard.tsx, bölüm 1) */
+.solea-root { font-family: 'Plus Jakarta Sans Variable', system-ui, sans-serif; }
+.solea-root h1, .solea-root h2, .solea-root h3, .solea-root .font-display {
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+}
+.solea-root .font-mono-num {
+  font-family: 'JetBrains Mono Variable', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+@keyframes solea-orbit-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes solea-orbit-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+@keyframes solea-solar-breathe { 0%, 100% { transform: scale(1); opacity: 0.72; } 50% { transform: scale(1.07); opacity: 0.96; } }
+@keyframes solea-aurora-drift { 0%, 100% { transform: translate3d(0, 0, 0) scale(1); } 50% { transform: translate3d(18px, -12px, 0) scale(1.06); } }
+.animate-orbit-slow { animation: solea-orbit-cw 95s linear infinite; }
+.animate-orbit-mid { animation: solea-orbit-ccw 68s linear infinite; }
+.animate-orbit-fast { animation: solea-orbit-cw 48s linear infinite; }
+.animate-orbit-inner { animation: solea-orbit-ccw 34s linear infinite; }
+.orbit-paused { animation-play-state: paused; }
+.animate-solar-breathe { animation: solea-solar-breathe 5.5s ease-in-out infinite; }
+.animate-aurora { animation: solea-aurora-drift 14s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-slow, .animate-orbit-mid, .animate-orbit-fast, .animate-orbit-inner,
+  .animate-solar-breathe, .animate-aurora { animation: none !important; }
+}
+input[type='date']::-webkit-calendar-picker-indicator { filter: invert(0.8); cursor: pointer; }
+select option { background: #120e24; color: #f1f5f9; }
+.sql-kod .k { color: #fda4af; } .sql-kod .s { color: #86efac; } .sql-kod .c { color: #64748b; font-style: italic; }
+.sql-kod .p { color: #fbbf24; } .sql-kod .n { color: #67e8f9; }
