@@ -1,0 +1,46 @@
+organizasyon_id,ad,vergi_no,sektor,sehir_id,kayit_tarihi
+1,Migros,3342331444,Danışmanlık,1,2025-10-15
+2,Çalık Enerji,6041077282,Sağlık,1,2026-04-04
+3,Sezer San.,3461913325,Yazılım,1,2026-06-26
+4,Tevetoğlu Eraslan A.Ş.,6384691345,Üretim,1,2026-01-13
+5,Demirel A.Ş.,5851297032,Sağlık,1,2025-12-23
+6,Aksu Arsoy Tic.,4048664376,Yazılım,1,2026-10-09
+7,Borusan Otomotiv,9688350435,Finans,1,2026-02-19
+8,Limak İnşaat,9484794724,Lojistik,1,2025-06-13
+9,Gülen Akgündüz San.,5797535404,Finans,1,2026-01-05
+10,Çorlu İnönü A.Ş.,9051354530,Finans,25,2025-11-16
+11,Konya Şeker Fabrikası,8413195083,Eğitim,3,2026-03-13
+12,Akgündüz Karadeniz Tic.,1408682679,E-ticaret,1,2025-03-12
+13,Erdoğan Zorlu Ltd.,6441610557,E-ticaret,1,2025-08-18
+14,Aksu San.,9351728471,Finans,5,2026-07-19
+15,Bilir Yorulmaz Şti.,6802098081,Eğitim,5,2025-06-28
+16,Zengin San.,3042564208,E-ticaret,1,2026-08-12
+17,Aksu Dumanlı Şti.,5612625534,Danışmanlık,4,2026-03-28
+18,Ülker Şti.,1837688251,Üretim,17,2025-08-23
+19,Çalık Enerji,2065983005,Sağlık,6,2025-11-21
+20,Karadeniz Tic.,9693195150,Danışmanlık,1,2025-07-16
+21,Bilir Tarhan Ltd.,8796247443,Yazılım,10,2025-10-19
+22,Alemdar San.,9707498495,Finans,16,2026-10-12
+23,Öcalan Tic.,8531866142,Finans,1,2025-03-07
+24,Indeks Bilgisayar,8355391086,Üretim,17,2026-08-20
+25,Akça Tic.,6094902275,Üretim,35,2025-05-20
+26,Bilir Şafak Şti.,4819463948,Yazılım,1,2025-10-08
+27,İskenderun Demir Çelik,2494859983,Sağlık,1,2026-03-25
+28,Bilgin Sezgin Ltd.,6390940254,E-ticaret,2,2025-04-02
+29,GAP İnşaat,9166113970,Danışmanlık,5,2026-11-13
+30,Dumanlı Eraslan Ltd.,6794269335,Yazılım,6,2026-11-01
+31,Yüksel Aslan Tic.,6622844827,Yazılım,5,2026-09-11
+32,İskenderun Demir Çelik,2007763259,Yazılım,1,2025-12-19
+33,Petrol Ofisi,9285059776,Finans,2,2026-10-02
+34,Aslan San.,1280130558,Eğitim,3,2026-08-25
+35,Güçlü A.Ş.,4061539034,Danışmanlık,17,2026-03-29
+36,Güçlü A.Ş.,3486244548,Sağlık,1,2025-12-14
+37,Durdu Tarhan San.,9237235959,Yazılım,11,2026-10-11
+38,Limak Yatırım,2943491459,Yazılım,1,2025-09-20
+39,Gül Şti.,8629688984,Medya,7,2026-04-07
+40,Teknosa İç ve Dış Ticaret,8524540306,Sağlık,1,2026-10-12
+41,Akçay Soylu Ltd.,1722637449,Eğitim,14,2025-05-15
+42,Türk Traktör,1413204698,Danışmanlık,19,2025-12-02
+43,TP Petrol Dağıtım,4074015025,Üretim,3,2026-10-25
+44,Hayrioğlu A.Ş.,6891488253,Danışmanlık,1,2025-07-15
+45,Sezer Akça Ltd.,9119164825,Üretim,1,2025-11-15
